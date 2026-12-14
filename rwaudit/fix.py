@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import math
 import re
+from pathlib import Path
 
 import fitz
 
@@ -333,7 +334,17 @@ def _text_under(page, line_height):
     return count
 
 
-def fix_pdf(src, dest, policy, c_em=None, field_pt=None, pages=None, include_image=True, details=None, legacy_room_origin=False, check_outside=False):
+class SavedFixError(RuntimeError):
+    """A repair failed validation and was not published."""
+
+    def __init__(self, check, totals):
+        self.check = check
+        self.totals = dict(totals)
+        super().__init__(f"saved fix failed {check}; output not published")
+
+
+def fix_pdf(src, dest, policy, c_em=None, field_pt=None, pages=None, include_image=True, details=None, legacy_room_origin=False, check_outside=False, index_file=None):
+    dest = Path(dest)
     doc = fitz.open(src)
     totals = {
         "n_slots": 0,
@@ -346,45 +357,74 @@ def fix_pdf(src, dest, policy, c_em=None, field_pt=None, pages=None, include_ima
         "text_under_box": 0,
     }
     original=fitz.open(src) if check_outside else None
-    wanted = None if pages is None else set(pages)
-    page_details = []
-    for index, page in enumerate(doc):
-        if wanted is not None and index not in wanted:
-            continue
-        before = len(page_details)
-        counts = fix_page(
-            page, policy, c_em=c_em, field_pt=field_pt, include_image=include_image, details=page_details, legacy_room_origin=legacy_room_origin
-        )
-        for item in page_details[before:]:
-            item["page"] = index
-            if details is not None:
-                details.append(item)
-        for key in totals:
-            totals[key] += counts[key]
-    dest.parent.mkdir(parents=True, exist_ok=True)
     tmp = dest.with_suffix(".pdf.tmp")
-    # Drop unreferenced source content streams as well as visible old paths.
-    # Level 1 collects unreachable old streams. Optional stream deduplication /
-    # whole-file cleaning can hang on legacy PDFs and is not needed to remove paths.
-    meta=dict(doc.metadata);meta["keywords"]=(meta.get("keywords") or "")+"; rwaudit_legacy_room_origin="+str(bool(legacy_room_origin)).lower();doc.set_metadata(meta)
-    doc.save(tmp, deflate=True, garbage=1, clean=False)
-    doc.close()
-    # Fail closed: never publish a claimed fix with an exploitable inner box.
-    from rwaudit.observe import anchor_boxes
-    with fitz.open(tmp) as saved:
-        clear_drawings()
-        for item in page_details:
-            if item['action'] not in ('fixed_inplace','relaid_out'):
+    published = False
+    try:
+        wanted = None if pages is None else set(pages)
+        page_details = []
+        checked_pages = []
+        for index, page in enumerate(doc):
+            if wanted is not None and index not in wanted:
                 continue
-            hits=anchor_boxes(saved[int(item['page'])],item['page_rect'])
-            if len(hits)!=1 or abs(fitz.Rect(hits[0]['rect']).width-item['new_width_pt'])>.02:
-                raise RuntimeError('saved fix failed the single-box postcondition')
-    tmp.replace(dest)
-    totals["legacy_room_origin"]=bool(legacy_room_origin)
-    if check_outside:
-        from rwaudit.verify import compare_outside
-        with fitz.open(dest) as repaired:totals["outside_bars"]=compare_outside(original,repaired,page_details)
-        original.close()
+            checked_pages.append(index)
+            before = len(page_details)
+            counts = fix_page(
+                page, policy, c_em=c_em, field_pt=field_pt, include_image=include_image,
+                details=page_details, legacy_room_origin=legacy_room_origin
+            )
+            for item in page_details[before:]:
+                item["page"] = index
+                if details is not None:
+                    details.append(item)
+            for key in totals:
+                totals[key] += counts[key]
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        # Retain the existing saved-file round trip and garbage-collection mode.
+        meta = dict(doc.metadata)
+        meta["keywords"] = (meta.get("keywords") or "") + "; rwaudit_legacy_room_origin=" + str(bool(legacy_room_origin)).lower()
+        doc.set_metadata(meta)
+        doc.save(tmp, deflate=True, garbage=1, clean=False)
+        doc.close()
+        from rwaudit.observe import anchor_boxes
+        with fitz.open(tmp) as saved:
+            clear_drawings()
+            for item in page_details:
+                if item['action'] not in ('fixed_inplace', 'relaid_out'):
+                    continue
+                hits = anchor_boxes(saved[int(item['page'])], item['page_rect'])
+                if len(hits) != 1 or abs(fitz.Rect(hits[0]['rect']).width - item['new_width_pt']) > .02:
+                    raise SavedFixError('single_box', totals)
+            if totals['relayout_mismatch']:
+                raise SavedFixError('relayout_mismatch', totals)
+            if totals['text_under_box']:
+                raise SavedFixError('text_under_box', totals)
+            # Check reopened content as well as the existing in-memory count.
+            totals['saved_text_under_box'] = sum(
+                _text_under(saved[index], median_line_height(saved[index]))
+                for index in checked_pages
+            )
+            if totals['saved_text_under_box']:
+                raise SavedFixError('saved_text_under_box', totals)
+            if check_outside:
+                from rwaudit.verify import compare_outside
+                totals['outside_bars'] = compare_outside(original, saved, page_details)
+        if index_file is not None:
+            from rwaudit.verify import main_verify
+            checked = main_verify(tmp, Path(index_file))
+            totals['verify_failures'] = checked['n_leaks']
+            totals['verify_checked'] = checked['n_checked']
+            if checked['n_leaks']:
+                raise SavedFixError('inserted_name', totals)
+        totals['legacy_room_origin'] = bool(legacy_room_origin)
+        tmp.replace(dest)
+        published = True
+    finally:
+        if not doc.is_closed:
+            doc.close()
+        if original is not None and not original.is_closed:
+            original.close()
+        if not published:
+            tmp.unlink(missing_ok=True)
     print(
         f"fixed_inplace {totals['fixed_inplace']} relaid_out {totals['relaid_out']} "
         f"needs_source_fix {totals['needs_source_fix']} field_box {totals['field_box']} "

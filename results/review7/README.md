@@ -1,5 +1,14 @@
 # Review 7 execution and public evidence
 
+## Current canonical D4
+
+Use `python results/review7/refusal_aware_rebuilt.py --out <new-directory>` from
+the RWaudit root. The old `refusal_correction.py` command now forwards to this
+generator. Current canonical D4 is the verified G1-only Review 8 rebuild;
+previous versions are in Git commit `97cbcff`, without duplicate archive files.
+The sections below retain the original study execution record and private-input
+requirements; their original no-push instruction describes that historical run.
+
 All new public outputs live here. Run commands from `experiments/v3/realworld/`. The branch stays `v2-experiments`; no commit/push/stash or main/tag/paper change is authorized. Existing private corpora, saved inserted/exact-redacted inputs, assigned names and private salt are dependencies, not public export files. No images, PDFs, recovered text or original font programs are exported. Temporary saved-file round trips and width-array processing caches are outside the public selection and contain no new source assignments.
 
 The fixed production default is `legacy_room_origin=False`; CLI `--legacy-room-origin` restores the former room and finite-field behaviour. Corrected field fills the entire available box-start room; a finite `field_pt` only limits legacy behaviour. T3 re-layout and all existing detector/classifier/geometry tolerances are preserved. `--check-outside` adds a diagnostic only. Every file's flag scope is recorded in `file_metadata.json`; metric records and temporary PDFs also carry flags.
@@ -29,7 +38,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 results/review7/replay.py --out /tmp/review7-p
 PYTHONDONTWRITEBYTECODE=1 python3 results/review7/privacy.py --allowlist privacy_allowlist.txt
 ```
 
-The raw frozen D4 implementation mistakenly conditioned ambiguity refusals geometrically and used assigned rather than detected T3 in an overflow branch. `refusal_correction.py` fixes only those affected refused-slot records to follow the sealed rule, keeping raw scores intact; this post-seal implementation deviation is disclosed. It reranks no other records, fits no parameter, and performs no new repair/insertion. D1 uses native HarfBuzz with kern on and ligatures off, but inferred language rather than explicitly forcing English as stated in the amendment; that deviation is recorded. Feasibility excludes missing original programs/glyphs and placement failures without substitutions.
+The raw frozen D4 implementation and the original post-seal correction are superseded for canonical D4. The original correction source is in Git commit 97cbcff. The current rebuilt generator removes the incorrect extra T3 fit restriction, retains separate width-window misses, and is also reached through the compatibility command `refusal_correction.py`. D1 uses native HarfBuzz with kern on and ligatures off, but inferred language rather than explicitly forcing English as stated in the amendment; that deviation is recorded. Feasibility excludes missing original programs/glyphs and placement failures without substitutions.
 
 `conclude.py` adjudicates hypotheses and writes the sourced report. `finish.py` verifies hashes/postconditions and writes per-file flag metadata. `SHA256SUMS` covers every output, including the report, except its own unavoidable self-index entry. The report lists all file hashes; its own hash is referenced externally. Final privacy scanning is repeated against the exact export without changing its bytes after checksums. Detector semantics and the existing reviewed word scopes match Reviews 5/6; no new exempt word is added.
 

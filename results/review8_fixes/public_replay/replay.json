@@ -1,0 +1,317 @@
+{
+  "passed": true,
+  "coverage_identities_passed": true,
+  "weighted_identities_passed": true,
+  "tables": [
+    {
+      "file": "table4_end_to_end.csv",
+      "passed": true,
+      "rows": 360
+    },
+    {
+      "file": "table3_fixed_and_refused.csv",
+      "passed": true,
+      "rows": 1080
+    },
+    {
+      "file": "paired_differences.csv",
+      "passed": true,
+      "rows": 160
+    },
+    {
+      "file": "embedded_rates.csv",
+      "passed": true,
+      "rows": 348
+    },
+    {
+      "file": "embedded_end_to_end.csv",
+      "passed": true,
+      "rows": 150
+    },
+    {
+      "file": "window_curve.csv",
+      "passed": true,
+      "rows": 928
+    },
+    {
+      "file": "embedded_metric_differences.csv",
+      "passed": true,
+      "rows": 150
+    },
+    {
+      "file": "table6_field_rates.csv",
+      "passed": true,
+      "rows": 48
+    },
+    {
+      "file": "table6_field_pairs.csv",
+      "passed": true,
+      "rows": 8
+    },
+    {
+      "file": "matched_same_slots.csv",
+      "passed": true,
+      "rows": 50
+    },
+    {
+      "file": "common_fixed_rates.csv",
+      "passed": true,
+      "rows": 360
+    }
+  ],
+  "identities": [
+    {
+      "mode": "fixed",
+      "variant": "pymupdf",
+      "channel": "g1",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "fixed",
+      "variant": "pymupdf",
+      "channel": "g2",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "fixed",
+      "variant": "class_0.5em",
+      "channel": "g1",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "fixed",
+      "variant": "class_0.5em",
+      "channel": "g2",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "fixed",
+      "variant": "class_1em",
+      "channel": "g1",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "fixed",
+      "variant": "class_1em",
+      "channel": "g2",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "fixed",
+      "variant": "class_2em",
+      "channel": "g1",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "fixed",
+      "variant": "class_2em",
+      "channel": "g2",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "fixed",
+      "variant": "field",
+      "channel": "g1",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "fixed",
+      "variant": "field",
+      "channel": "g2",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "fixed",
+      "variant": "class_0.5em_norel",
+      "channel": "g1",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "fixed",
+      "variant": "class_0.5em_norel",
+      "channel": "g2",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "legacy",
+      "variant": "pymupdf",
+      "channel": "g1",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "legacy",
+      "variant": "pymupdf",
+      "channel": "g2",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "legacy",
+      "variant": "class_0.5em",
+      "channel": "g1",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "legacy",
+      "variant": "class_0.5em",
+      "channel": "g2",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "legacy",
+      "variant": "class_1em",
+      "channel": "g1",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "legacy",
+      "variant": "class_1em",
+      "channel": "g2",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "legacy",
+      "variant": "class_2em",
+      "channel": "g1",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "legacy",
+      "variant": "class_2em",
+      "channel": "g2",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "legacy",
+      "variant": "field",
+      "channel": "g1",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "legacy",
+      "variant": "field",
+      "channel": "g2",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "legacy",
+      "variant": "class_0.5em_norel",
+      "channel": "g1",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    },
+    {
+      "mode": "legacy",
+      "variant": "class_0.5em_norel",
+      "channel": "g2",
+      "n": 422,
+      "T1": 56,
+      "T2": 57,
+      "T3": 309,
+      "passed": true
+    }
+  ],
+  "weights": {
+    "T1": 0.115234375,
+    "T2": 0.11328125,
+    "T3": 0.771484375
+  },
+  "reference_gate": {
+    "passed": true,
+    "width_only_bits": 5.281303013132832,
+    "exact_box_bits": 6.65431120912241
+  },
+  "legacy_room_origin": "both modes",
+  "reference_scope": "published per-cell geometry summaries; no private geometry cache recomputation",
+  "scope": "statistical replay from public numeric scores; no document/salt/attack access"
+}

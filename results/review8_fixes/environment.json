@@ -1,0 +1,14 @@
+{
+  "python": "3.13.2",
+  "platform": "Darwin",
+  "architecture": "arm64",
+  "packages": {
+    "PyMuPDF": "1.27.2.2",
+    "numpy": "2.3.4",
+    "scipy": "1.17.1",
+    "fonttools": "4.62.1",
+    "pypdf": "6.9.2"
+  },
+  "local_cpu_only": true,
+  "spend_aud": 0
+}

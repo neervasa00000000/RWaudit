@@ -10,7 +10,7 @@ import fitz
 
 from rwaudit.context import annotate
 from rwaudit.detect import detect_page
-from rwaudit.fix import fix_pdf
+from rwaudit.fix import SavedFixError, fix_pdf
 from rwaudit.fonts import model_path
 from rwaudit.leak import assess, space_width
 from rwaudit.textlayer import median_line_height
@@ -108,11 +108,14 @@ def main(argv=None):
         scan(args.pdf, args.out, args.model, args.c_em, args.field_pt, include_gaps=args.gaps)
         return 0
     if args.cmd == "fix":
-        totals = fix_pdf(args.pdf, Path(args.out), args.policy, c_em=args.c_em, field_pt=args.field_pt, legacy_room_origin=args.legacy_room_origin, check_outside=args.check_outside)
+        try:
+            totals = fix_pdf(args.pdf, Path(args.out), args.policy, c_em=args.c_em,
+                             field_pt=args.field_pt, legacy_room_origin=args.legacy_room_origin,
+                             check_outside=args.check_outside, index_file=args.index_file)
+        except (SavedFixError, OSError, ValueError) as error:
+            print(str(error), file=sys.stderr)
+            return 1
         Path(args.out+".audit.json").write_text(json.dumps(totals,indent=2)+"\n")
-        if args.index_file is not None:
-            checked = main_verify(Path(args.out), args.index_file)
-            totals["verify_failures"] = checked["n_leaks"]
         return 0
     if args.cmd == "verify":
         result = main_verify(args.pdf, args.index_file)

@@ -1,0 +1,5 @@
+_apply_added,added_drawing,added_opaque_white_rectangles,changed_objects,content_stream_rewriting_same_geometry,doc_hash,expected_changed_objects,fail_closed_would_block,max_geometry_drift_millipoints,moved_or_resized,nonwhite_added_drawings,operator_verified_added_objects,pages_checked,relayout_mismatch,removed_drawing,repaired_pdf_kept_private,reproduced,saved_text_under_box,something_else,source_position_overlap_glyphs,text_under_box,untouched_pages_operator_identical,variant
+7,7,7,7,0,5243ee3ae4f07b1ed5bbcc8c706616839d72737b1500cf2356057363b78dbd6b,7,False,0,0,0,7,1,0,0,True,True,0,0,0,0,0,class_0.5em
+6,6,6,6,0,5243ee3ae4f07b1ed5bbcc8c706616839d72737b1500cf2356057363b78dbd6b,6,False,0,0,0,6,1,0,0,True,True,0,0,0,0,0,class_1em
+6,6,6,6,0,5243ee3ae4f07b1ed5bbcc8c706616839d72737b1500cf2356057363b78dbd6b,6,False,0,0,0,6,1,0,0,True,True,0,0,0,0,0,class_2em
+0,0,0,0,0,5243ee3ae4f07b1ed5bbcc8c706616839d72737b1500cf2356057363b78dbd6b,0,False,0,0,0,0,1,0,0,True,True,0,0,0,0,0,field

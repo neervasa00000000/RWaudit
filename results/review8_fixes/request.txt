@@ -1,0 +1,67 @@
+Yes, the first three points are for Cursor, because they are changes to the rwaudit code and the scoring code. Table 1 is partly for Cursor too: it can recompute the missing 1 em column if the original benchmark script and name lists are on your machine. The broader evidence (a fresh corpus, a mismatched name list and real fonts) is new experiments, so I left it out of this prompt.
+
+Paste this into Cursor with your local RWaudit checkout open:
+
+```
+You are working in my local RWaudit repository (public main is commit 97cbcff). Make the changes below on a new local branch. Do not push, do not open a pull request, and do not rewrite git history. Do not modify or delete any released result file under results/ or records/, and do not change protocol/ or any sealed protocol or amendment file. Write every new output to a new folder, results/review8_fixes/.
+
+Rules:
+- Do not invent numbers. Every number you report must come from a file you produced or read, and you must name that file.
+- The source PDFs, inserted name strings, Census index mapping and hashing salt are private. If a step needs them and they are not available (see RWAUDIT_PRIVATE_DATA in README.md), stop that step and tell me exactly which inputs are missing. Do not substitute simulated data and present it as a study result.
+- Do not change the repair geometry, the class widths, or which slots are refused, except where a new check blocks the output.
+
+Task 1. Make the saved-file checks fail-closed (rwaudit/fix.py and rwaudit/__main__.py).
+Current behaviour, which you should confirm before editing:
+- fix.py saves to dest.with_suffix(".pdf.tmp"), reopens it, and calls tmp.replace(dest) only if check (i) passes: for each modified slot, exactly one bar of the planned width within 0.02 pt (lines 372-382).
+- The re-laid word-order result is only counted as relayout_mismatch (line 282).
+- text_under_box is only counted (line 286). It counts any non-space glyph that overlaps a detected box by more than 20% of the glyph area. It is not limited to hidden-name glyphs.
+- __main__.py lines 110-116 run the optional name-string check (main_verify) only when --index-file is given, after the output has been written, and a failure does not remove the file.
+Required behaviour:
+- Before tmp.replace(dest), fail if any re-laid line has relayout_mismatch, and fail if text_under_box is greater than 0.
+- If --index-file is given, run the name-string check on the temporary file before it replaces the output, and fail if any inserted name is found.
+- On any failure: delete the temporary file, do not write or replace the output, do not write the .audit.json for a published file, print which check failed, and exit non-zero.
+- Keep the existing counts in the audit JSON.
+- Add tests for each failure path and for the passing path, using synthetic PDFs you create in the test. Then run the existing test groups that can run without private fixtures, and report which ones you could not run.
+- In your report, state that text_under_box counts any glyph overlapping a detected box, so a visible glyph that legitimately overlaps a box would now block output. Count how often that happens on the study files if they are available.
+
+Task 2. Find the cause of the drawing-object changes outside the bars.
+Known facts from results/review7/main_outside.csv, corrected rerun, primary cohort, 165 files:
+- Drawing objects outside the planned bars changed in 126, 121 and 112 files at 0.5, 1 and 2 em (1,260, 1,122 and 907 objects). Under the field policy, 1 object changed in 1 file.
+- Every affected primary file had at least one fixed running-text (T3) slot. The no-relayout control had 0 changed drawing objects.
+- compare_outside in rwaudit/verify.py (lines 40-73) stores counts only and never blocks output. Its docstring says planned T3 word movement is reported as a text change.
+- The repaired PDFs are not in the public repository.
+What to do:
+- If the study inputs are available, rerun the repair for the primary files and keep the repaired PDFs locally. Do not commit or upload them.
+- For changed drawing objects outside the bars, classify each change as one of: content-stream rewriting with the same geometry, a moved or resized drawing, a removed drawing, an added drawing, or something else. Compare the drawing operators in the content streams, not only get_drawings() output.
+- Check whether the change comes from page.apply_redactions, from remove_slot_boxes or _remove_generated_rect_streams in fix.py, from redrawing the following words, or from doc.save(..., garbage=1).
+- Report the classification counts per policy, and say whether any change moves, removes or adds visible content outside the bars.
+- Do not call the changes harmless unless the classification shows that.
+- After the cause is known, propose how compare_outside should gate the output. Do not enable that gate until I approve the rule, because the current diagnostic also counts intended changes.
+
+Task 3. Rebuild the refusal-aware attacker D4.
+Current D4 is in results/review7/score.py, function score, attacker "refusal_aware", with refusal_context, plus the post-seal correction in results/review7/refusal_correction.py.
+Problem, from the released per-slot records, primary cohort, G1: on fixed slots, D4 leaves the true name out of its candidate set on 102 of 362, 91 of 349 and 71 of 323 slots, mostly T3 (92, 85 and 71). The plain policy-aware attacker does this on 22, 14 and 2. A fit rule that matches the tool cannot exclude the true name on a slot the tool fixed.
+The tool's decision is in rwaudit/fix.py:
+- class_target (lines 15-23): rounded = ceil(span/class - 1e-9) * class. Refuse if room + 0.2 < span. If room < rounded - 1e-6, the target becomes the room.
+- Room (lines 138-141), default mode: T3 uses column_right_pt - rect[0]. T1 and T2 use next_x_pt, or column_right_pt if there is no next glyph, minus rect[0].
+- T3 overflow (lines 172-179): refuse if the last following word's x1 + shift > column_right_pt + 0.5, where shift = target - span.
+- Ambiguity refusals (lines 203-220): no_rectangle_at_anchor, enclosing_rectangle, bar_covering_another_slot.
+Required:
+- Write the rebuilt D4 as a new script. Do not edit score.py in a way that changes released outputs.
+- For each candidate name, decide "would be fixed" or "would be refused" with the tool's own rules above, including the detected slot type, the room rule, class_target and the T3 overflow rule. State how you treat ambiguity refusals, which do not depend on the candidate's width in the same way.
+- On a fixed slot, keep candidates that would be fixed. On a refused slot, keep candidates that would be refused. Keep refused and unmatched slots at their exact boxes in the end-to-end rate, as Table 5 does.
+- Acceptance check: on every fixed slot, the true name must be feasible. Report the count of fixed slots where it is not. If that count is not zero, explain why before reporting any rate.
+- If the private inputs or the cached inputs needed to rescore are missing, stop and list them.
+- Report natural-mix weighted end-to-end top-10 over all 422 primary slots, G1, window 0.25 pt, with 95% document-bootstrap intervals, for 0.5, 1 and 2 em. Put them beside the plain policy-aware rates 21.71%, 18.60% and 19.34%, and beside the current corrected D4 rates 16.22%, 13.61% and 14.35%. Say whether the rebuilt rates are higher than the plain rates.
+
+Task 4. Table 1, 1 em column.
+results/table1_cells.csv has columns exact, padme, C8, C32 and C64, and no C16 column. The paper's 1 em row is C = 16 px at 16 px font size. results/table1_provenance.json marks the manuscript mapping PROVISIONAL.
+- If the benchmark code and name lists that produced this export are available, recompute the C = 16 px cells with the same method, lists, fonts and sizes. First reproduce the existing C8, C32 and C64 columns exactly, and only then write the C16 values.
+- Write results/review8_fixes/table1_cells_with_C16.csv. Do not overwrite results/table1_cells.csv.
+- Check the recomputed values against the paper's 1 em figures: mean 1.967 bits, 62.8% removed, and the five-font and six-font means 1.865 and 1.872. Report any difference. Do not change the paper's Table 1 numbers.
+- If the benchmark inputs are missing, stop and say so.
+
+When finished, report: the files you changed, the tests you ran and their results, the new numbers with their source files, anything you could not run and why, and a git diff summary. Do not commit unless I ask.
+```
+
+When Cursor finishes, send me its report. I'll check the numbers against the released results before anything goes into the paper.

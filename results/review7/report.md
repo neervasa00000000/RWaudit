@@ -24,7 +24,7 @@ Detector annotations were deterministically regenerated from the same saved exac
 
 The frozen harness initially imposed the production single-bar gate on the known multi-box no-relayout observational control, aborting a document task; this was corrected so the unchanged control is measured, not redefined as a repair. Source: implementation_notes.json; main_resume3_FAILURE_log.txt.
 
-The frozen scorer’s D4 ambiguity exception was not correctly implemented in two branches. The corrected D4 table omits geometric outcome conditioning for ambiguity refusals and uses the detected T3 overflow branch; it changes no constant, fit, original repair or plain-attacker score. Raw frozen scores remain available. This is a disclosed post-seal implementation correction, not silently recast as a pristine preregistration. Source: refusal_correction.json; refusal_correction_audit.csv; implementation_notes.json.
+The original D4 correction addressed two branches but left an erroneous outcome/fit restriction. Its results are superseded by the verified Review 8 rebuild in the canonical refusal_aware CSVs. Outcome-feasibility exclusions on fixed slots are zero; separate original width-window misses are retained. Raw frozen scores and the superseded correction remain audit evidence, with prior versions available in Git commit 97cbcff. This remains a disclosed post-seal implementation rebuild, not a pristine preregistration. Sources: refusal_aware_rebuilt_provenance.json; canonical refusal_aware_per_slot.csv; Git commit 97cbcff.
 
 The optional outside-bar checker and pure geometry lookups were accelerated after a local CPU profile and equivalence testing; frozen core files were not edited. Completed checkpoints were reused; interrupted in-flight document tasks restarted, and their exact partial-policy attempt count was not logged. Formatting/grouping code was written after the seal, while the scoring, font handling and numerical estimator were frozen beforehand. HarfBuzz inferred language rather than explicitly forcing the English language stated in the prose. Sources: runtime_acceleration.json; implementation_notes.json; prereg_hashes.json; execution.json.
 
@@ -372,34 +372,49 @@ Source: window_curve.csv; cells are type-weighted top-10 % / lift pp, with all C
 
 The primary window is marked in the middle of the measured curve; it was not selected for the strongest result. Increasing a window can improve truth coverage while admitting higher-prior alternatives, so top-10 need not be monotone. Meaning for the paper: qualify reported recovery by the specified observation window. Sources: window_curve.csv; prereg_hashes.json.
 
-## D4 — refusal-conditioned attacker
+## D4 — refusal-conditioned attacker (canonical Review 8 rebuild)
 
-Source: refusal_aware_by_outcome.csv; plain fixed/refused rows in table3_fixed_and_refused.csv.
+The canonical files now use the existing verified Review 8 tool-outcome rebuild. The prior weighted G1 rates 16.22%, 13.61% and 14.35% are superseded. Previous versions are available in Git commit 97cbcff; the redundant archive was removed from the current checkout at the user’s request. Source: refusal_aware_rebuilt_provenance.json; Git commit 97cbcff.
 
-| Class | Outcome | n | Weighted G1 top-10 % [CI] | Lift pp [CI] |
-|---|---|---|---|---|
-| class_0.5em | fixed | 362 | 12.78 [9.38, 16.35] | 7.46 [4.12, 10.82] |
-| class_0.5em | refused | 54 | 31.26 [19.18, 43.60] | 24.68 [11.74, 38.37] |
+The active regeneration entry point is `python results/review7/refusal_aware_rebuilt.py --out <new-directory>`. It regenerates the four canonical CSVs from the existing public Review 8 per-slot records and outcome evidence. The optional `--rescore` executes the byte-identical archived original rebuilt scorer and requires its original private inputs; it was not run for this promotion. `refusal_correction.py` is a compatibility entry point for the current generator. Its original implementation is in Git commit 97cbcff; the original JSON/audit metadata remain historical research records. Raw refusal_aware rows in main_scores.csv, the plain scores, repair outputs and Tables 2–4 are unchanged. Sources: refusal_aware_rebuilt.py; refusal_aware_rebuilt_source.py; ../../results/d4_rebuild_release/preflight.json.
+
+Scope: **G1 only**, the 422 primary synthetic slots, window ±0.25 pt. No new G2 rebuild is claimed; superseded canonical G2 records remain in Git commit 97cbcff. The outcome rule uses detected type, the tool’s room/class rounding/cap/overflow rules, and its visible-word selection. The erroneous extra T3 insertion-fit restriction is removed. No-anchor/enclosing-path ambiguity is a candidate-independent nuisance; other-anchor overlap uses the candidate geometry. Refused and unmatched slots retain their exact observations. This is an implementation rebuild after the original seal, not a newly preregistered result. Sources: refusal_aware_rebuilt_source.py; ../review8_fixes/d4_status.json.
+
+### Outcome-feasibility acceptance and separate width-window misses
+
+| Class | Fixed slots | Outcome check excludes true name | Tool-outcome infeasible | Original width-window misses retained |
+|---|---:|---:|---:|---:|
+| class_0.5em | 362 | 0 | 0 | 22 |
+| class_1em | 349 | 0 | 0 | 14 |
+| class_2em | 323 | 0 | 0 | 2 |
+
+Source: canonical refusal_aware_per_slot.csv, fields outcome_excludes_true and truth_tool_feasible. The outcome-feasibility counts are zero; the final in_window field still records the original width-likelihood misses. Those misses are not forced into the candidate set. The predicted/observed class differences for the retained window misses are documented in ../review8_fixes/d4_window_misses.csv.
+
+### Fixed, refused and unmatched outcomes
+
+| Class | Outcome | n | Natural-mix weighted G1 top-10 % [95% CI] | Lift pp [95% CI] |
+|---|---|---:|---|---|
+| class_0.5em | fixed | 362 | 16.46 [12.73, 20.54] | 11.13 [7.71, 14.84] |
+| class_0.5em | refused | 54 | 47.71 [36.19, 59.37] | 41.13 [30.12, 53.08] |
 | class_0.5em | unmatched | 6 | 50.00 [43.60, 56.40] | 28.20 [0.00, 56.40] |
-| class_1em | fixed | 349 | 9.52 [6.18, 13.11] | 4.28 [1.66, 7.42] |
-| class_1em | refused | 67 | 27.74 [17.75, 37.91] | 21.14 [10.01, 31.59] |
+| class_1em | fixed | 349 | 12.10 [8.45, 16.16] | 6.86 [3.96, 10.23] |
+| class_1em | refused | 67 | 44.92 [35.15, 54.66] | 38.31 [28.63, 48.14] |
 | class_1em | unmatched | 6 | 50.00 [43.60, 56.40] | 28.20 [0.00, 56.40] |
-| class_2em | fixed | 323 | 7.61 [4.46, 11.05] | 2.58 [-0.10, 5.24] |
-| class_2em | refused | 93 | 30.33 [21.12, 39.45] | 23.69 [13.79, 33.38] |
+| class_2em | fixed | 323 | 9.42 [5.92, 13.04] | 4.40 [2.15, 6.97] |
+| class_2em | refused | 93 | 45.49 [36.69, 54.38] | 38.86 [29.73, 48.52] |
 | class_2em | unmatched | 6 | 50.00 [43.60, 56.40] | 28.20 [0.00, 56.40] |
 
-Source: refusal_aware_end_to_end.csv; refusal_aware_gain.csv.
+Source: canonical refusal_aware_by_outcome.csv. Weights renormalize over the available types for outcome subsets, as in the unchanged public estimator.
 
-| Class | Channel | Weighted end-to-end top-10 % [CI] | Lift pp [CI] | Gain over plain pp [CI] |
-|---|---|---|---|---|
-| class_0.5em | g1 | 16.22 [12.42, 20.37] | 10.47 [6.80, 14.41] | -5.49 [-7.89, -3.39] |
-| class_0.5em | g2 | 16.22 [12.42, 20.37] | 10.47 [6.80, 14.41] | -5.49 [-7.89, -3.39] |
-| class_1em | g1 | 13.61 [9.93, 17.47] | 7.86 [4.44, 11.29] | -4.99 [-7.37, -3.09] |
-| class_1em | g2 | 13.61 [9.93, 17.47] | 7.86 [4.44, 11.29] | -4.99 [-7.37, -3.09] |
-| class_2em | g1 | 14.35 [10.71, 18.32] | 8.60 [5.17, 12.21] | -4.99 [-7.44, -2.88] |
-| class_2em | g2 | 14.35 [10.71, 18.32] | 8.60 [5.17, 12.21] | -4.99 [-7.44, -2.88] |
+### End-to-end canonical results
 
-Status knowledge is favourable side information, not a proof that an off-grid box always identifies refusal: capped successful fixes can also be off-grid. The attacker also receives all-type fit eligibility, so its gain cannot be attributed solely to refusal status. Nongeometric refusals do not receive a made-up name-dependent outcome condition. Whether this combined information improves empirical recovery is reported above, without assuming it must. Meaning for the paper: replace “we did not test refusal conditioning” with this specified stress attacker and its result. Sources: refusal_correction.py; refusal_correction.json; refusal_aware_gain.csv; PREREG.md.
+| Class | Channel | n | Natural-mix weighted top-10 % [95% CI] | Lift pp [95% CI] | Paired gain over plain pp [95% CI] |
+|---|---|---:|---|---|---|
+| class_0.5em | g1 | 422 | 21.71 [17.77, 25.89] | 15.96 [12.14, 19.97] | 0.00 [0.00, 0.00] |
+| class_1em | g1 | 422 | 18.85 [14.99, 22.90] | 13.10 [9.60, 16.86] | 0.25 [0.00, 0.78] |
+| class_2em | g1 | 422 | 19.59 [15.81, 23.76] | 13.84 [10.46, 17.56] | 0.25 [0.00, 0.79] |
+
+Sources: canonical refusal_aware_end_to_end.csv; refusal_aware_gain.csv. Intervals use the unchanged document bootstrap (2,000 resamples; seed 20261213); natural weights are T1=59/512, T2=58/512, T3=395/512. The rebuilt rate equals the plain G1 rate at 0.5 em and exceeds it at 1 and 2 em. This favourable outcome-knowledge stress test does not establish that an off-grid box uniquely identifies refusal. No paper file was changed. Sources: ../review8_fixes/d4_comparison.csv; ../../tests/statistics.py.
 
 ## E — consistency, privacy, provenance and execution
 
@@ -479,6 +494,9 @@ Source: execution.json; implementation_notes.json; runtime_acceleration.json.
 
 ## Every output file and SHA-256
 
+The current SHA256SUMS is authoritative for the canonical rebuild, its new source/provenance files, without redundant history copies. The retained inventory below predates this promotion; the four replaced D4 entries have been updated. The original inventory is available in the report at Git commit 97cbcff.
+
+
 Checksums cover all output files, including this report, in SHA256SUMS. A checksum index cannot contain its own checksum without a self-reference; it is the sole self-index exception. This report’s own digest is recorded there rather than recursively embedded below. file_metadata.json records room-flag scope for every file.
 
 Source: file_metadata.json; SHA256SUMS.
@@ -486,7 +504,7 @@ Source: file_metadata.json; SHA256SUMS.
 | Output file | SHA-256 |
 |---|---|
 | HASH_READY.md | 43cd6ad80dc742368287900252ddf9d8c4750113f5d6d1765f82c8dc1332eed5 |
-| README.md | 8b3258964434fbf920bdb1cceae6a54e9f6bf5a70a50651f2342cd56c3d7af23 |
+| README.md | 58ee3c111cd383382f01b01f1942c040853858340d9a8114677b528be478b1cc |
 | SHA256SUMS | self-index exception |
 | analyze.py | a12695df6e69447ccc67f2bda7942eb1ceda3dcbc99d0c64222c9cfaeef82c41 |
 | cache/014c8cfb631d3891bab8b73ac67ef97cf4c245e8b91682fac17176fc3ef043c3.json | c21234abf6a6ccca3af7ab051aa689a4fc5d6e65bfce3bcafd2f5edfa9246f39 |
@@ -947,13 +965,13 @@ Source: file_metadata.json; SHA256SUMS.
 | privacy_summary.json | 8017ec69979903a81d4d77bcbe272d69e06ef2ae27e600f0d1700947a7d675f6 |
 | r7_common.py | 50b0b9b4f5ca3af516f5f874bd16fb8f69ca25d89e48837dcee809b4796d94b2 |
 | reference_gate_preflight.json | d28eee05784ffbe56d5a923e508aefe7b905857f13fd8b82fac36cd4de36e632 |
-| refusal_aware_by_outcome.csv | 682c0003ac06ddaae06695d32a0c97d0bc6a89be664c80d5278acc1401adaa37 |
-| refusal_aware_end_to_end.csv | 4e22861d6b5563e4f412d813bd9eecd39b9d8538e8e95c90c3d6e896b718795e |
-| refusal_aware_gain.csv | 3e46d26914273f4b3c84d88f91155ec68013462b97a0ce41e2b589c4b158aafe |
-| refusal_aware_per_slot.csv | 394f611f1d22e09e4ec5e28d295d8da143580688e49d5f38a8a923b5dde7583b |
+| refusal_aware_by_outcome.csv | ffd8ba93021c725c80f3881cbecdf3f1580c457ce850b554f4add24fbf02c9b4 |
+| refusal_aware_end_to_end.csv | 8fc2c61d56efaa5360c5cc74160308440b8f225312a0b71b1d5c8e561ad0da28 |
+| refusal_aware_gain.csv | 758816fca488276fd0083ffb4fd1eda1d6081cf0faed4e19f27e84a9a29c2a6a |
+| refusal_aware_per_slot.csv | 26cded0f2537d912f3600e1ec219267c6f6b8a47992232de6ca46aaf7388052d |
 | refusal_causes.csv | a4bb2b117e2462e65165833020b8f4045d0ede5745e4810cb32c8884713cb4ce |
 | refusal_correction.json | 95b60f92b65e82b708a5c009225b86cadf17c584cb6852bd9eb2d9b102f82590 |
-| refusal_correction.py | 18e4e7bc2d29c97fe493fad2d1262a75b9ccfc9698fbb1a4e685d56c2a6c799d |
+| refusal_correction.py | 421fd27f72203bb9324008935273174113f43f7f6919580d2e252630a423c3f6 |
 | refusal_correction_audit.csv | b5956e47abf80eb1776762f92d00cd0844fb6111cb6930e87cdbc1dfe123aa71 |
 | refusal_correction_log.txt | e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 |
 | repair_probe.json | 76542609eaa0af0e7515b94cd0bd5aaf80889f8a36907b1b789befc128160f35 |

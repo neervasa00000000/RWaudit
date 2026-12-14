@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "files": 684,
+  "hits": {
+    "name": 0,
+    "email": 0,
+    "place": 0
+  },
+  "scoped_reviewed_occurrences": 2,
+  "violations": [],
+  "inventory": "private inserted-name assignments, not exported",
+  "scanner": "accepted case-sensitive word-boundary semantics",
+  "scope": "all package files except private/working/Git directories and this output"
+}

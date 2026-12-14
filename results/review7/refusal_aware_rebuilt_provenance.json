@@ -1,0 +1,39 @@
+{
+  "scope": "G1 only; primary cohort; window +/-0.25 pt",
+  "source_rebuild": "results/review8_fixes/rebuild_d4.py",
+  "source_scorer_sha256": "a5f03f67839dcf6d89622d2f4e2ab94b7007e695db47695d38db907b3a270142",
+  "archived_scorer_sha256": "a5f03f67839dcf6d89622d2f4e2ab94b7007e695db47695d38db907b3a270142",
+  "inputs": [
+    {
+      "file": "d4_per_slot.csv",
+      "sha256": "cc677e7e6d292cb6c170e9f067ef608a1c4d8d6dc24acb7eaa313d8573f22a6f"
+    },
+    {
+      "file": "d4_acceptance_per_slot.csv",
+      "sha256": "0831123d3511133e2b7b1ce4c3e91a41ffabc4aabe420310002bb898bc420423"
+    }
+  ],
+  "publication_changes": "Original scoring fields preserved; attacker tag normalized to canonical refusal_aware; outcome evidence joined by slot hash and policy",
+  "statistics": "Unchanged tests/statistics.py; document bootstrap seed 20261213, 2000 draws; weights 59/512, 58/512, 395/512",
+  "superseded": "git:97cbcff:results/review7/ (no duplicate archive in the current tree)",
+  "unrebuilt_G2": "Not supplied as canonical; superseded G2 records are in Git commit 97cbcff",
+  "window_misses": "Not forced into the window; in_window retained byte-for-value from rebuilt per-slot evidence",
+  "generated": [
+    {
+      "file": "refusal_aware_per_slot.csv",
+      "sha256": "26cded0f2537d912f3600e1ec219267c6f6b8a47992232de6ca46aaf7388052d"
+    },
+    {
+      "file": "refusal_aware_by_outcome.csv",
+      "sha256": "ffd8ba93021c725c80f3881cbecdf3f1580c457ce850b554f4add24fbf02c9b4"
+    },
+    {
+      "file": "refusal_aware_end_to_end.csv",
+      "sha256": "8fc2c61d56efaa5360c5cc74160308440b8f225312a0b71b1d5c8e561ad0da28"
+    },
+    {
+      "file": "refusal_aware_gain.csv",
+      "sha256": "758816fca488276fd0083ffb4fd1eda1d6081cf0faed4e19f27e84a9a29c2a6a"
+    }
+  ]
+}

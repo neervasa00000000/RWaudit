@@ -1,0 +1,43 @@
+claim,paper_value,recomputed,difference,population,source
+mean_bits,1.967,1.9668378567014067,-0.00016214329859343124,"census_2010, six fonts, three sizes",table1_population_means.csv
+percent_removed,62.8,62.75847358482294,-0.041526415177060017,"census_2010, six fonts, three sizes",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,2.017436246296636,0.152436246296636,"all, five_proportional_fonts, all_sizes",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,1.602966372986409,-0.262033627013591,"all, five_proportional_fonts, 12",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,1.9545745385014324,0.08957453850143238,"all, five_proportional_fonts, 16",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,2.4947678274020655,0.6297678274020655,"all, five_proportional_fonts, 24",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,1.9337688151250012,0.06876881512500121,"census_2010, five_proportional_fonts, all_sizes",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,1.5248440230999403,-0.3401559769000597,"census_2010, five_proportional_fonts, 12",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,1.8651103067757444,0.0001103067757444176,"census_2010, five_proportional_fonts, 16",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,2.411352115499319,0.546352115499319,"census_2010, five_proportional_fonts, 24",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,1.743685434405663,-0.12131456559433706,"ssa_given, five_proportional_fonts, all_sizes",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,1.3531890492443515,-0.5118109507556485,"ssa_given, five_proportional_fonts, 12",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,1.6776133258226706,-0.18738667417732935,"ssa_given, five_proportional_fonts, 16",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,2.2002539281499667,0.3352539281499667,"ssa_given, five_proportional_fonts, 24",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,2.230222606207363,0.3652226062073629,"synthetic_full, five_proportional_fonts, all_sizes",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,1.7954616555392362,-0.06953834446076379,"synthetic_full, five_proportional_fonts, 12",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,2.1699674051304374,0.3049674051304374,"synthetic_full, five_proportional_fonts, 16",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,2.725238757952416,0.860238757952416,"synthetic_full, five_proportional_fonts, 24",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,2.162068129448516,0.297068129448516,"arezzo_surnames, five_proportional_fonts, all_sizes",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,1.738370764062108,-0.126629235937892,"arezzo_surnames, five_proportional_fonts, 12",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,2.105607116276878,0.24060711627687792,"arezzo_surnames, five_proportional_fonts, 16",table1_population_means.csv
+five_proportional_fonts_mean_bits,1.865,2.6422265080065617,0.7772265080065617,"arezzo_surnames, five_proportional_fonts, 24",table1_population_means.csv
+six_fonts_mean_bits,1.872,2.050520350148224,0.17852035014822376,"all, six_fonts, all_sizes",table1_population_means.csv
+six_fonts_mean_bits,1.872,1.6421180817345604,-0.2298819182654397,"all, six_fonts, 12",table1_population_means.csv
+six_fonts_mean_bits,1.872,1.9707735890117217,0.09877358901172162,"all, six_fonts, 16",table1_population_means.csv
+six_fonts_mean_bits,1.872,2.53866937969839,0.66666937969839,"all, six_fonts, 24",table1_population_means.csv
+six_fonts_mean_bits,1.872,1.9668378567014067,0.09483785670140654,"census_2010, six_fonts, all_sizes",table1_population_means.csv
+six_fonts_mean_bits,1.872,1.5696911092331958,-0.30230889076680434,"census_2010, six_fonts, 12",table1_population_means.csv
+six_fonts_mean_bits,1.872,1.8721711339518166,0.00017113395181644897,"census_2010, six_fonts, 16",table1_population_means.csv
+six_fonts_mean_bits,1.872,2.4586513269192083,0.5866513269192082,"census_2010, six_fonts, 24",table1_population_means.csv
+six_fonts_mean_bits,1.872,1.78466875616058,-0.08733124383942004,"ssa_given, six_fonts, all_sizes",table1_population_means.csv
+six_fonts_mean_bits,1.872,1.4061505401798124,-0.46584945982018766,"ssa_given, six_fonts, 12",table1_population_means.csv
+six_fonts_mean_bits,1.872,1.6937910588716647,-0.1782089411283354,"ssa_given, six_fonts, 16",table1_population_means.csv
+six_fonts_mean_bits,1.872,2.254064669430263,0.38206466943026274,"ssa_given, six_fonts, 24",table1_population_means.csv
+six_fonts_mean_bits,1.872,2.246234656424786,0.3742346564247858,"synthetic_full, six_fonts, all_sizes",table1_population_means.csv
+six_fonts_mean_bits,1.872,1.7989941217719434,-0.07300587822805671,"synthetic_full, six_fonts, 12",table1_population_means.csv
+six_fonts_mean_bits,1.872,2.1899834093709933,0.31798340937099323,"synthetic_full, six_fonts, 16",table1_population_means.csv
+six_fonts_mean_bits,1.872,2.7497264381314204,0.8777264381314203,"synthetic_full, six_fonts, 24",table1_population_means.csv
+six_fonts_mean_bits,1.872,2.2043401313061235,0.3323401313061234,"arezzo_surnames, six_fonts, all_sizes",table1_population_means.csv
+six_fonts_mean_bits,1.872,1.7936365557532905,-0.0783634442467096,"arezzo_surnames, six_fonts, 12",table1_population_means.csv
+six_fonts_mean_bits,1.872,2.127148753852413,0.25514875385241287,"arezzo_surnames, six_fonts, 16",table1_population_means.csv
+six_fonts_mean_bits,1.872,2.692235084312669,0.8202350843126689,"arezzo_surnames, six_fonts, 24",table1_population_means.csv

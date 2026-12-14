@@ -1,0 +1,17 @@
+test_any_glyph_count_failure_is_closed (__main__.PublicationTests.test_any_glyph_count_failure_is_closed) ... ok
+test_failure_preserves_existing_destination_and_audit (__main__.PublicationTests.test_failure_preserves_existing_destination_and_audit) ... ok
+test_outside_diagnostic_stays_non_blocking (__main__.PublicationTests.test_outside_diagnostic_stays_non_blocking) ... ok
+test_partial_save_exception_cleans_temp (__main__.PublicationTests.test_partial_save_exception_cleans_temp) ... ok
+test_passing_name_check_precedes_replacement_and_is_audited (__main__.PublicationTests.test_passing_name_check_precedes_replacement_and_is_audited) ... ok
+test_passing_path_keeps_counts_and_publishes_one_bar (__main__.PublicationTests.test_passing_path_keeps_counts_and_publishes_one_bar) ... ok
+test_real_name_check_runs_on_temp_and_blocks (__main__.PublicationTests.test_real_name_check_runs_on_temp_and_blocks) ... ok
+test_reopened_glyph_count_is_also_closed (__main__.PublicationTests.test_reopened_glyph_count_is_also_closed) ... ok
+test_save_or_name_input_exception_cleans_temp (__main__.PublicationTests.test_save_or_name_input_exception_cleans_temp) ... ok
+test_single_bar_failure_cleans_temporary_file (__main__.PublicationTests.test_single_bar_failure_cleans_temporary_file) ... ok
+test_visible_glyph_at_an_untouched_box_also_blocks (__main__.PublicationTests.test_visible_glyph_at_an_untouched_box_also_blocks) ... ok
+test_word_order_failure_is_closed (__main__.PublicationTests.test_word_order_failure_is_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.921s
+
+OK

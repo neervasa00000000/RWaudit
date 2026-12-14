@@ -1,0 +1,5 @@
+doc_hash,variant,pages_compared,pages_with_visible_nontext_change,changed_nontext_pixels,significant_nontext_pixels,significant_pixels_outside_added_paint,diagnostic
+5243ee3ae4f07b1ed5bbcc8c706616839d72737b1500cf2356057363b78dbd6b,class_0.5em,1,1,1653,1636,0,non-text SVG-node rendering; not a production gate
+5243ee3ae4f07b1ed5bbcc8c706616839d72737b1500cf2356057363b78dbd6b,class_1em,1,1,987,970,0,non-text SVG-node rendering; not a production gate
+5243ee3ae4f07b1ed5bbcc8c706616839d72737b1500cf2356057363b78dbd6b,class_2em,1,1,987,970,0,non-text SVG-node rendering; not a production gate
+5243ee3ae4f07b1ed5bbcc8c706616839d72737b1500cf2356057363b78dbd6b,field,,,0,0,0,non-text SVG-node rendering; not a production gate

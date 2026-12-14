@@ -1,0 +1,119 @@
+{
+  "passed": true,
+  "branch": "review8-fail-closed-d4",
+  "source_rebuild_verified": true,
+  "scorer_byte_identical": true,
+  "per_slot_scoring_fields_unchanged": true,
+  "git_baseline_files_verified": [
+    {
+      "file": "refusal_aware_per_slot.csv",
+      "sha256": "394f611f1d22e09e4ec5e28d295d8da143580688e49d5f38a8a923b5dde7583b",
+      "bytes": 1003893,
+      "byte_identical_to_97cbcff": true
+    },
+    {
+      "file": "refusal_aware_end_to_end.csv",
+      "sha256": "4e22861d6b5563e4f412d813bd9eecd39b9d8538e8e95c90c3d6e896b718795e",
+      "bytes": 17360,
+      "byte_identical_to_97cbcff": true
+    },
+    {
+      "file": "refusal_aware_gain.csv",
+      "sha256": "3e46d26914273f4b3c84d88f91155ec68013462b97a0ce41e2b589c4b158aafe",
+      "bytes": 12330,
+      "byte_identical_to_97cbcff": true
+    },
+    {
+      "file": "refusal_aware_by_outcome.csv",
+      "sha256": "682c0003ac06ddaae06695d32a0c97d0bc6a89be664c80d5278acc1401adaa37",
+      "bytes": 37940,
+      "byte_identical_to_97cbcff": true
+    },
+    {
+      "file": "refusal_correction.py",
+      "sha256": "18e4e7bc2d29c97fe493fad2d1262a75b9ccfc9698fbb1a4e685d56c2a6c799d",
+      "bytes": 4670,
+      "byte_identical_to_97cbcff": true
+    },
+    {
+      "file": "refusal_correction.json",
+      "sha256": "95b60f92b65e82b708a5c009225b86cadf17c584cb6852bd9eb2d9b102f82590",
+      "bytes": 347,
+      "byte_identical_to_97cbcff": true
+    },
+    {
+      "file": "refusal_correction_audit.csv",
+      "sha256": "b5956e47abf80eb1776762f92d00cd0844fb6111cb6930e87cdbc1dfe123aa71",
+      "bytes": 1738,
+      "byte_identical_to_97cbcff": true
+    },
+    {
+      "file": "report.md",
+      "sha256": "ed74de6cf6751928f5cbb691eac266e01806fc2fbb101af4a3743e6c1b3a798f",
+      "bytes": 101560,
+      "byte_identical_to_97cbcff": true
+    }
+  ],
+  "protected_files_unchanged": 560,
+  "table_hashes_unchanged": {
+    "results/review5/a6_per_type_all_policies.csv": "c90dc10c4849cc7d78e9fe56b392e143d66baa6f00dfc0a9111fe8fee7aa4a96",
+    "results/review7/table3_fixed_and_refused.csv": "ca64ed446e92ab320191be874b6bbd63fbd6c1157ffa4881c82bd437a455b72b",
+    "results/review7/table4_end_to_end.csv": "7b2b48463290638f8301dda91e6011f9bc25310337ee0f2f1543885cc3e272ac",
+    "results/review7/table6_field_pairs.csv": "9937b62794ea864d47e19e0288998a6a4d01b5eb1cb5832bd70f145a71849ce1",
+    "results/review7/table6_field_rates.csv": "227cd032e611bb21078dbff3eaec9b7c7afec1e7749986879a909cb2b8b1d385",
+    "results/table1_cells.csv": "e05083ac4ff69e14ae8655dea49a5d407c83f18352433750453db297a7e59a9a",
+    "results/table1_provenance.json": "b49217634f3c46d84debbb0da61dafd1d22ca3270b9f1df9702ceaeccf1686b2"
+  },
+  "canonical_scope": "G1 only, 422 primary slots per policy, +/-0.25 pt",
+  "rates": [
+    {
+      "variant": "class_0.5em",
+      "fixed_slots": 362,
+      "outcome_excludes_true": 0,
+      "tool_infeasible": 0,
+      "end_to_end_n": "422",
+      "top10": 0.2170974869192855,
+      "lo": 0.17770185011669265,
+      "hi": 0.2588775062862126,
+      "preserved_width_window_misses": 22,
+      "historical_top10": 0.16216979678983565,
+      "historical_extra_T3_exclusions": 80,
+      "rebuilt_extra_T3_exclusions": 0
+    },
+    {
+      "variant": "class_1em",
+      "fixed_slots": 349,
+      "outcome_excludes_true": 0,
+      "tool_infeasible": 0,
+      "end_to_end_n": "422",
+      "top10": 0.18852416448623074,
+      "lo": 0.14994491900033538,
+      "hi": 0.2290213864698073,
+      "preserved_width_window_misses": 14,
+      "historical_top10": 0.13609318754448316,
+      "historical_extra_T3_exclusions": 77,
+      "rebuilt_extra_T3_exclusions": 0
+    },
+    {
+      "variant": "class_2em",
+      "fixed_slots": 323,
+      "outcome_excludes_true": 0,
+      "tool_infeasible": 0,
+      "end_to_end_n": "422",
+      "top10": 0.19594393770378615,
+      "lo": 0.1580681626522207,
+      "hi": 0.2376398485481449,
+      "preserved_width_window_misses": 2,
+      "historical_top10": 0.1435129607620386,
+      "historical_extra_T3_exclusions": 69,
+      "rebuilt_extra_T3_exclusions": 0
+    }
+  ],
+  "replay_tables": 11,
+  "replay_passed": true,
+  "base_commit_still_reachable": true,
+  "validated_head": "97cbcff0f9bd1d96acd2245c841534d5a4bc890a",
+  "publication_authorized": true,
+  "validation_scope": "pre-publication evidence; publication commit is recorded in Git",
+  "scope_note": "Existing Review 8 fail-closed source changes are retained; no paper, protocol, repair-output or plain-score change by this promotion"
+}

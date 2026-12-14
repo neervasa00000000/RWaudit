@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "reproduced_cells": 72,
+  "existing_values_verified": 360,
+  "exact_matches": 360,
+  "C16_values": 72,
+  "inputs": [
+    {
+      "path": "ieee_access/scripts/r6lib.py",
+      "sha256": "f49fe930f8c00b78a3cba6ca47b86d6d1b75dcf7bbcca3eec1193bac7d9c5fc8"
+    },
+    {
+      "path": "experiments/v3/fixes/spans_census_2010.npz",
+      "sha256": "c5f458769775bf6aba96481bc1b5e1244176426965a1fba5a48de2979325f2f8"
+    },
+    {
+      "path": "experiments/v3/fixes/spans_ssa_given.npz",
+      "sha256": "c06bc9264df5726ed10203ba7630a03976f9ecf02476724148bb390445211a64"
+    },
+    {
+      "path": "experiments/v3/fixes/spans_synthetic_full.npz",
+      "sha256": "3a52d6a3dccf72921d4f7cdbd0e8cbd78cf15e564ce4e40e7a195138616b8341"
+    },
+    {
+      "path": "experiments/v3/fixes/spans_arezzo_surnames.npz",
+      "sha256": "9aa3c201c3425a142d8104cc3bb948e73cec4e5c8ffe97d4b9a8b0c5cd2c1ff9"
+    }
+  ],
+  "method": "Original r6lib H/published_width over original cached name-list spans and priors; no redraw or substitutes",
+  "manuscript_mapping": "C16 is the fixed 16-pixel class; it equals 1 em only at 16-pixel font size. Other sizes retained for exact original population comparison."
+}

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "executed": 12,
+  "failures": 0,
+  "errors": 0,
+  "fixture_scope": "synthetic PDFs; count and reader faults explicitly injected"
+}

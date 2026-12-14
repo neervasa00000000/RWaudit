@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "recorded_utc": "2026-12-14T11:06:23.109559+00:00",
+  "branch": "review8-fail-closed-d4",
+  "base_commit": "97cbcff0f9bd1d96acd2245c841534d5a4bc890a",
+  "protected_released_files_verified": 534,
+  "modified_tracked_files": [
+    "rwaudit/fix.py",
+    "rwaudit/__main__.py"
+  ],
+  "private_repaired_pdfs": 660,
+  "all_private_pdfs_git_ignored": true,
+  "publication_tests_passed": 12,
+  "planner_test_groups_passed": 4,
+  "existing_regression_groups_passed": 15,
+  "statistical_replay_tables": 11,
+  "primary_count_identities": 24,
+  "no_commit_push_or_pr": true,
+  "outside_drawing_gate_enabled": false,
+  "privacy_passed": true,
+  "root_release_index_not_rewritten": true,
+  "checksum_scope": "all new public Review 8 files except this self-index; plus both edited source files"
+}

@@ -1,0 +1,4 @@
+  File "[RWaudit]/results/review8_fixes/rebuild_d4.py", line 156
+    context_rule='Detected type, exact pre-repair room and tool-visible following words; insertion fit rule retained only through the original allowed prior, not imposed anew on T3')))
+                                                                                                                                                                                       ^
+SyntaxError: unmatched ')'

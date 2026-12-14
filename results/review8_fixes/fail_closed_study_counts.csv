@@ -1,0 +1,5 @@
+variant,n_files,text_under_box,saved_text_under_box,files_with_glyph_overlap,source_position_overlap_glyphs,files_with_source_position_overlap,relayout_mismatch,fail_closed_would_block
+class_0.5em,165,108,108,3,108,3,1,4
+class_1em,165,108,108,3,108,3,1,4
+class_2em,165,108,108,3,108,3,1,4
+field,165,123,123,4,123,4,0,4

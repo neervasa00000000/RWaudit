@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checks": {
+    "root": {
+      "passed": true,
+      "entries": 684
+    },
+    "nested": {
+      "passed": true,
+      "entries": 499
+    }
+  },
+  "archive_copies_included": false,
+  "protocol_index_unchanged": true,
+  "commands": [
+    "shasum -a 256 -c SHA256SUMS (root)",
+    "shasum -a 256 -c SHA256SUMS (results/review7)"
+  ]
+}

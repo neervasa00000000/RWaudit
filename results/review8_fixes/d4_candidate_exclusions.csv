@@ -1,0 +1,13 @@
+variant,slot_type,n_fixed,plain_window_exclusions,released_D4_window_exclusions,rebuilt_window_exclusions,weighting
+class_0.5em,T1,56,4,4,4,unweighted counts
+class_0.5em,T2,54,6,6,6,unweighted counts
+class_0.5em,T3,252,12,92,12,unweighted counts
+class_0.5em,all,362,22,102,22,unweighted counts
+class_1em,T1,56,3,3,3,unweighted counts
+class_1em,T2,54,3,3,3,unweighted counts
+class_1em,T3,239,8,85,8,unweighted counts
+class_1em,all,349,14,91,14,unweighted counts
+class_2em,T1,56,0,0,0,unweighted counts
+class_2em,T2,54,0,0,0,unweighted counts
+class_2em,T3,213,2,71,2,unweighted counts
+class_2em,all,323,2,71,2,unweighted counts

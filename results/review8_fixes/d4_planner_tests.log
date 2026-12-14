@@ -1,0 +1,9 @@
+test_class_target_scalar_equivalence_at_boundaries (__main__.PlannerTests.test_class_target_scalar_equivalence_at_boundaries) ... ok
+test_detected_t3_uses_only_tool_visible_tail (__main__.PlannerTests.test_detected_t3_uses_only_tool_visible_tail) ... ok
+test_missing_anchor_is_width_independent_refusal (__main__.PlannerTests.test_missing_anchor_is_width_independent_refusal) ... ok
+test_other_anchor_uses_half_open_point_boundary (__main__.PlannerTests.test_other_anchor_uses_half_open_point_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.054s
+
+OK

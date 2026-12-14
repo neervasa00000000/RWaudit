@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "released_files_unchanged": 534,
+  "repair_geometry_functions_ast_unchanged": true,
+  "candidate_class_target_boundary_cases": 921,
+  "d4_rows": 1266,
+  "d4_tables_replayed": true,
+  "primary_counts_per_policy": {
+    "T1": 56,
+    "T2": 57,
+    "T3": 309
+  },
+  "weights": {
+    "T1": 0.115234375,
+    "T2": 0.11328125,
+    "T3": 0.771484375
+  },
+  "branch": "review8-fail-closed-d4",
+  "HEAD_unchanged": true,
+  "local_main_unchanged": true,
+  "committed": false,
+  "pushed": false,
+  "pull_request_opened": false,
+  "drawing_gate_enabled": false,
+  "private_pdfs_ignored": true,
+  "public_new_files": 83
+}

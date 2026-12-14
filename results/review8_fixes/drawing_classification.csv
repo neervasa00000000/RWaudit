@@ -1,0 +1,5 @@
+variant,n_files,affected_files,_apply_added,_apply_removed,added_drawing,added_opaque_white_rectangles,changed_objects,content_stream_rewriting_same_geometry,expected_changed_objects,fail_closed_would_block,fallback_operator_comparison_pages,fallback_paint_ops_added,fallback_paint_ops_removed,moved_or_resized,nonwhite_added_drawings,operator_verified_added_objects,pages_checked,relayout_mismatch,removed_drawing,repaired_pdf_kept_private,reproduced,saved_text_under_box,something_else,source_position_overlap_glyphs,text_under_box,untouched_pages_operator_identical,max_geometry_drift_millipoints,files_with_glyph_overlap,files_with_source_position_overlap
+class_0.5em,165,126,1259,1,1259,1259,1260,0,1260,4,1,28,4,0,0,1259,336,1,1,165,165,108,0,108,108,5836,0,3,3
+class_1em,165,121,1122,0,1122,1122,1122,0,1122,4,0,0,0,0,0,1122,336,1,0,165,165,108,0,108,108,5836,0,3,3
+class_2em,165,112,907,0,907,907,907,0,907,4,0,0,0,0,0,907,336,1,0,165,165,108,0,108,108,5836,0,3,3
+field,165,1,0,1,0,0,1,0,1,4,1,5,17,0,0,0,336,0,1,165,165,123,0,123,123,5836,0,4,4

@@ -1,0 +1,397 @@
+{
+  "doc_hash": "c0a9707a97b6fd3f607f71a346f4c4ee0617def9fea48ec1519ad41cbc25bab8",
+  "expected_changed_objects": 6,
+  "stages": [
+    {
+      "stage": "_remove_generated_rect_streams",
+      "removed": 1,
+      "added": 0,
+      "removed_signatures": [
+        {
+          "type": "fs",
+          "width": 1.0,
+          "color": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fill": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "items": {
+            "re": 1
+          }
+        }
+      ],
+      "added_signatures": [],
+      "operator_removed": {
+        "q": 1,
+        "Q": 1,
+        "re": 1,
+        "B": 1,
+        "h": 1
+      },
+      "operator_added": {}
+    },
+    {
+      "stage": "remove_slot_boxes",
+      "removed": 1,
+      "added": 0,
+      "removed_signatures": [
+        {
+          "type": "fs",
+          "width": 1.0,
+          "color": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fill": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "items": {
+            "re": 1
+          }
+        }
+      ],
+      "added_signatures": [],
+      "operator_removed": {
+        "q": 1,
+        "Q": 1,
+        "re": 1,
+        "B": 1,
+        "h": 1
+      },
+      "operator_added": {}
+    },
+    {
+      "stage": "_apply",
+      "removed": 7,
+      "added": 6,
+      "removed_signatures": [
+        {
+          "type": "s",
+          "width": 1.0,
+          "color": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "fill": null,
+          "items": {
+            "l": 6
+          }
+        },
+        {
+          "type": "s",
+          "width": 1.0,
+          "color": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "fill": null,
+          "items": {
+            "l": 6
+          }
+        },
+        {
+          "type": "s",
+          "width": 1.0,
+          "color": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "fill": null,
+          "items": {
+            "l": 6
+          }
+        },
+        {
+          "type": "s",
+          "width": 1.0,
+          "color": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "fill": null,
+          "items": {
+            "l": 6
+          }
+        }
+      ],
+      "added_signatures": [
+        {
+          "type": "fs",
+          "width": 1.0,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "fill": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "items": {
+            "re": 1
+          }
+        },
+        {
+          "type": "fs",
+          "width": 1.0,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "fill": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "items": {
+            "re": 1
+          }
+        },
+        {
+          "type": "fs",
+          "width": 1.0,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "fill": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "items": {
+            "re": 1
+          }
+        },
+        {
+          "type": "fs",
+          "width": 1.0,
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "fill": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "items": {
+            "re": 1
+          }
+        }
+      ],
+      "operator_removed": {},
+      "operator_added": {
+        "q": 5,
+        "Q": 5,
+        "re": 6,
+        "B": 6,
+        "h": 6
+      }
+    },
+    {
+      "stage": "_remove_generated_rect_streams",
+      "removed": 1,
+      "added": 0,
+      "removed_signatures": [
+        {
+          "type": "fs",
+          "width": 1.0,
+          "color": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fill": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "items": {
+            "re": 1
+          }
+        }
+      ],
+      "added_signatures": [],
+      "operator_removed": {
+        "q": 1,
+        "Q": 1,
+        "re": 1,
+        "B": 1,
+        "h": 1
+      },
+      "operator_added": {}
+    },
+    {
+      "stage": "remove_slot_boxes",
+      "removed": 1,
+      "added": 0,
+      "removed_signatures": [
+        {
+          "type": "fs",
+          "width": 1.0,
+          "color": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fill": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "items": {
+            "re": 1
+          }
+        }
+      ],
+      "added_signatures": [],
+      "operator_removed": {
+        "q": 1,
+        "Q": 1,
+        "re": 1,
+        "B": 1,
+        "h": 1
+      },
+      "operator_added": {}
+    },
+    {
+      "stage": "_apply",
+      "removed": 1,
+      "added": 0,
+      "removed_signatures": [
+        {
+          "type": "s",
+          "width": 1.0,
+          "color": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "fill": null,
+          "items": {
+            "re": 1
+          }
+        }
+      ],
+      "added_signatures": [],
+      "operator_removed": {
+        "q": 2,
+        "Q": 2
+      },
+      "operator_added": {}
+    },
+    {
+      "stage": "_remove_generated_rect_streams",
+      "removed": 1,
+      "added": 0,
+      "removed_signatures": [
+        {
+          "type": "fs",
+          "width": 1.0,
+          "color": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fill": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "items": {
+            "re": 1
+          }
+        }
+      ],
+      "added_signatures": [],
+      "operator_removed": {
+        "q": 1,
+        "Q": 1,
+        "re": 1,
+        "B": 1,
+        "h": 1
+      },
+      "operator_added": {}
+    },
+    {
+      "stage": "remove_slot_boxes",
+      "removed": 1,
+      "added": 0,
+      "removed_signatures": [
+        {
+          "type": "fs",
+          "width": 1.0,
+          "color": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fill": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "items": {
+            "re": 1
+          }
+        }
+      ],
+      "added_signatures": [],
+      "operator_removed": {
+        "q": 1,
+        "Q": 1,
+        "re": 1,
+        "B": 1,
+        "h": 1
+      },
+      "operator_added": {}
+    },
+    {
+      "stage": "_apply",
+      "removed": 1,
+      "added": 0,
+      "removed_signatures": [
+        {
+          "type": "s",
+          "width": 1.0,
+          "color": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "fill": null,
+          "items": {
+            "re": 1
+          }
+        }
+      ],
+      "added_signatures": [],
+      "operator_removed": {
+        "q": 2,
+        "Q": 2
+      },
+      "operator_added": {}
+    },
+    {
+      "stage": "saved",
+      "pages": 98
+    }
+  ]
+}

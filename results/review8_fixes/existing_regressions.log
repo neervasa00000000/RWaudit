@@ -1,0 +1,30 @@
+test_fits_start_room (test_room.Tests.test_fits_start_room) ... ok
+test_name_independent_fields (test_room.Tests.test_name_independent_fields) ... ok
+test_outside_diagnostic (test_room.Tests.test_outside_diagnostic) ... ok
+test_saved_thread0_legacy (test_room.Tests.test_saved_thread0_legacy) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 9.834s
+
+OK
+PASS formula
+PASS channels
+fixed_inplace 1 relaid_out 0 needs_source_fix 0 field_box 0 relayout match 0 mismatch 0
+fixed_inplace 1 relaid_out 0 needs_source_fix 0 field_box 0 relayout match 0 mismatch 0
+fixed_inplace 1 relaid_out 0 needs_source_fix 0 field_box 0 relayout match 0 mismatch 0
+PASS box_replacement
+PASS worst_reader_bins
+fixed_inplace 1 relaid_out 0 needs_source_fix 0 field_box 0 relayout match 0 mismatch 0
+PASS inherited_miter_compound
+fixed_inplace 1 relaid_out 0 needs_source_fix 1 field_box 0 relayout match 0 mismatch 0
+PASS overlapping_fix_refusal
+PASS fixtures
+PASS slot_types
+slots 1
+fixed_inplace 0 relaid_out 1 needs_source_fix 0 field_box 0 relayout match 1 mismatch 0
+fixed_inplace 1 relaid_out 0 needs_source_fix 0 field_box 0 relayout match 0 mismatch 0
+fixed_inplace 0 relaid_out 0 needs_source_fix 1 field_box 0 relayout match 0 mismatch 0
+PASS scan_fix
+PASS gap_leak
+PASS stirling_padding
+passed 11 failed 0

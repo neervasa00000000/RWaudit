@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "branch": "review8-fail-closed-d4",
+  "source_rebuild": "results/review8_fixes",
+  "expected_rates_verified": true,
+  "expected_intervals_verified": true,
+  "git_baseline_files": [
+    {
+      "file": "refusal_aware_per_slot.csv",
+      "sha256": "394f611f1d22e09e4ec5e28d295d8da143580688e49d5f38a8a923b5dde7583b",
+      "bytes": 1003893,
+      "byte_identical_to_97cbcff": true
+    },
+    {
+      "file": "refusal_aware_end_to_end.csv",
+      "sha256": "4e22861d6b5563e4f412d813bd9eecd39b9d8538e8e95c90c3d6e896b718795e",
+      "bytes": 17360,
+      "byte_identical_to_97cbcff": true
+    },
+    {
+      "file": "refusal_aware_gain.csv",
+      "sha256": "3e46d26914273f4b3c84d88f91155ec68013462b97a0ce41e2b589c4b158aafe",
+      "bytes": 12330,
+      "byte_identical_to_97cbcff": true
+    },
+    {
+      "file": "refusal_aware_by_outcome.csv",
+      "sha256": "682c0003ac06ddaae06695d32a0c97d0bc6a89be664c80d5278acc1401adaa37",
+      "bytes": 37940,
+      "byte_identical_to_97cbcff": true
+    },
+    {
+      "file": "refusal_correction.py",
+      "sha256": "18e4e7bc2d29c97fe493fad2d1262a75b9ccfc9698fbb1a4e685d56c2a6c799d",
+      "bytes": 4670,
+      "byte_identical_to_97cbcff": true
+    },
+    {
+      "file": "refusal_correction.json",
+      "sha256": "95b60f92b65e82b708a5c009225b86cadf17c584cb6852bd9eb2d9b102f82590",
+      "bytes": 347,
+      "byte_identical_to_97cbcff": true
+    },
+    {
+      "file": "refusal_correction_audit.csv",
+      "sha256": "b5956e47abf80eb1776762f92d00cd0844fb6111cb6930e87cdbc1dfe123aa71",
+      "bytes": 1738,
+      "byte_identical_to_97cbcff": true
+    },
+    {
+      "file": "report.md",
+      "sha256": "ed74de6cf6751928f5cbb691eac266e01806fc2fbb101af4a3743e6c1b3a798f",
+      "bytes": 101560,
+      "byte_identical_to_97cbcff": true
+    }
+  ],
+  "duplicate_archive_included": false,
+  "baseline_commit": "97cbcff"
+}

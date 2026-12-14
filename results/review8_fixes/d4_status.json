@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "counts": [
+    {
+      "variant": "class_0.5em",
+      "fixed_slots": 362,
+      "true_name_tool_infeasible": 0,
+      "true_name_outcome_prior_excluded": 0
+    },
+    {
+      "variant": "class_1em",
+      "fixed_slots": 349,
+      "true_name_tool_infeasible": 0,
+      "true_name_outcome_prior_excluded": 0
+    },
+    {
+      "variant": "class_2em",
+      "fixed_slots": 323,
+      "true_name_tool_infeasible": 0,
+      "true_name_outcome_prior_excluded": 0
+    }
+  ],
+  "n_records": 1266,
+  "no_new_fits": true,
+  "bootstrap_seed": 20261213,
+  "bootstrap_resamples": 2000,
+  "ambiguity_rule": "No-anchor and enclosing-path ambiguity are observed candidate-independent nuisances: all widths refuse, retaining the prior. Other-anchor overlap uses candidate target, half-open centre containment and candidate old-box containment, for fixed and refused slots.",
+  "context_rule": "Detected type, exact pre-repair room and tool-visible following words; insertion fit rule retained only through the original allowed prior, not imposed anew on T3"
+}

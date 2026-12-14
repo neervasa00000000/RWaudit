@@ -1,0 +1,17 @@
+ M README.md
+ M SHA256SUMS
+ M results/review7/README.md
+ M results/review7/SHA256SUMS
+ M results/review7/refusal_aware_by_outcome.csv
+ M results/review7/refusal_aware_end_to_end.csv
+ M results/review7/refusal_aware_gain.csv
+ M results/review7/refusal_aware_per_slot.csv
+ M results/review7/refusal_correction.py
+ M results/review7/report.md
+ M rwaudit/__main__.py
+ M rwaudit/fix.py
+?? results/d4_rebuild_release/
+?? results/review7/refusal_aware_rebuilt.py
+?? results/review7/refusal_aware_rebuilt_provenance.json
+?? results/review7/refusal_aware_rebuilt_source.py
+?? results/review8_fixes/

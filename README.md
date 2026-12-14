@@ -67,11 +67,22 @@ or the salt. See `tests/README.md` for the private dependencies of full regressi
 The reported 15 passing groups comprise 11 historical compatibility groups and
 4 corrected/default groups. Recorded study pass logs are not fresh-install results.
 
-Raw `refusal_aware` rows in `main_scores.csv` are preserved audit evidence;
-canonical D4 results use `refusal_aware_per_slot.csv`. Recovery metrics reproduce
-the legacy run; 400 secondary bits comparisons differ in prior normalization.
-Neither limitation is removed from the evidence. Full rerender/reattack requires
-private input mappings and is not implied by the public score replay.
+Raw `refusal_aware` rows in `main_scores.csv` remain preserved audit evidence.
+Canonical D4 is the verified Review 8 **G1-only** rebuild in
+`results/review7/refusal_aware_per_slot.csv`, `refusal_aware_end_to_end.csv`,
+`refusal_aware_gain.csv` and `refusal_aware_by_outcome.csv`. Outcome-feasibility
+flags and the separate original width-window misses are retained in the per-slot
+file. Superseded versions are available in Git commit `97cbcff`; no redundant
+archive of the old canonical files is included in the current checkout.
+Regenerate with `python results/review7/refusal_aware_rebuilt.py --out <new-directory>`;
+the compatibility command `refusal_correction.py` forwards to this generator. The optional
+`--rescore` runs the archived rebuilt scorer and requires private study inputs.
+Superseded canonical G2 records are in Git; no rebuilt G2 result is claimed.
+The nested checksum index covers the current canonical files; previous
+versions remain in Git without duplicate archive files.
+Recovery metrics reproduce the legacy run; 400 secondary bits comparisons differ
+in prior normalization. Neither limitation is removed from the evidence. Full
+rerender/reattack requires private input mappings and is not implied by public replay.
 
 Protocol seals use UTC dates 12 and 13 December 2026, corresponding to Melbourne
 dates 13 and 14 December. Historical documents are unchanged; no OSF registration
@@ -88,7 +99,7 @@ Liberation SIL OFL 1.1, pdf-redactor CC0 and Stirling-PDF MIT core. No proprieta
 Stirling components are bundled. GovDocs1 documents are not redistributed here.
 
 Verify the entire package with `shasum -a 256 -c SHA256SUMS`. The nested
-`results/review7/SHA256SUMS` separately seals the byte-identical study snapshot.
+`results/review7/SHA256SUMS` separately seals the current Review 7 public files.
 
 The exact Table 1 caption/manuscript version was not supplied. The requested
 filename contains the verified 72-cell benchmark export; confirm its manuscript

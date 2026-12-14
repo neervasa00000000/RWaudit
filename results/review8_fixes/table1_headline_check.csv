@@ -1,0 +1,5 @@
+claim,paper_value,recomputed,difference,matches_reported_rounding,list_id,fonts,size,n,source,paper_claim_source
+mean_bits,1.967,1.9668378567014067,-0.00016214329859343124,True,census_2010,six_fonts,all_sizes,18,table1_population_means.csv,request.txt
+percent_removed,62.8,62.75847358482294,-0.041526415177060017,True,census_2010,six_fonts,all_sizes,18,table1_population_means.csv,request.txt
+five_font_mean_bits,1.865,1.8651103067757444,0.0001103067757444176,True,census_2010,five_proportional_fonts,16,5,table1_population_means.csv,request.txt
+six_font_mean_bits,1.872,1.8721711339518166,0.00017113395181644897,True,census_2010,six_fonts,16,6,table1_population_means.csv,request.txt

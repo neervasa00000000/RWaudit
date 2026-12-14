@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "primary_documents": 165,
+  "policies": 4,
+  "source_cohort": "same inserted primary documents as Review 7; only original evaluated pages repaired",
+  "no_new_gate_enabled": true,
+  "no_new_attacks": true,
+  "private_pdf_location": "data_raw/repaired/<doc_hash>/<policy>.pdf",
+  "operators": "Complete generated q/re/h/RG/rg/B/Q streams, with pypdf ContentStream fallback; drawing differences checked independently against native output and released totals",
+  "geometry_pair_tolerance_pt": 0.001
+}
