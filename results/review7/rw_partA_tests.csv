@@ -1,0 +1,12 @@
+test,status,legacy_room_origin
+formula,pass,True
+channels,pass,True
+box_replacement,pass,True
+worst_reader_bins,pass,True
+inherited_miter_compound,pass,True
+overlapping_fix_refusal,pass,True
+fixtures,pass,True
+slot_types,pass,True
+scan_fix,pass,True
+gap_leak,pass,True
+stirling_padding,pass,True

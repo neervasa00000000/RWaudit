@@ -1,0 +1,33 @@
+{
+  "scores": [],
+  "checks": [],
+  "outside": [],
+  "statuses": [
+    {
+      "split": "thread1",
+      "cohort": "primary",
+      "slot_hash": "8ded9c5a926a0393bcb7288ca9920b31210bafea843e63972831a3235422ba2d",
+      "context_hash": "55bffe5d1e22afb78d4171d6ccf67e6347493697ac0d2ad54046c7c9215d5d3f",
+      "doc_hash": "6b88c6be1dd158fe9668a96c5e6f62fca35d5f3128a110c975f7bc5e4d5c3bff",
+      "name_hash": "634eea3c9af2413b8d7901311f5bd52887268144adf1ff961d2c10f42946ce9b",
+      "slot_type": "T1",
+      "family": "Times/Times New Roman",
+      "status": "no_embedded_program",
+      "feasible": 0,
+      "legacy_room_origin": false
+    },
+    {
+      "split": "thread1",
+      "cohort": "primary",
+      "slot_hash": "232a145391fddedf7a79d9cb85e6314ef8b044f74a6205b90ab5138e7e9e388d",
+      "context_hash": "760ad7ff399a79f734d32124272744ab8faefa068f1cf6f8e270a158703643fa",
+      "doc_hash": "6b88c6be1dd158fe9668a96c5e6f62fca35d5f3128a110c975f7bc5e4d5c3bff",
+      "name_hash": "9ddf4ccd542cb4801b422db95a9dc6408afde0a93936ec43dcdc9934a1bc9881",
+      "slot_type": "T3",
+      "family": "Times/Times New Roman",
+      "status": "no_embedded_program",
+      "feasible": 0,
+      "legacy_room_origin": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+mode,legacy_room_origin,variant,fixed_slots,one_bar_pass,width_pass,no_residual_glyphs_pass,observed_slots,relayout_word_order_failures,outside_checked_files,outside_failed_files,text_changed_files,drawing_changed_files,image_changed_files
+fixed,False,class_0.5em,413,413,413,480,480,0,215,145,145,126,0
+fixed,False,class_1em,400,400,400,480,480,0,215,143,143,121,0
+fixed,False,class_2em,374,374,374,480,480,0,215,138,138,112,0
+fixed,False,field,122,122,122,480,480,0,215,20,19,1,0
+fixed,False,class_0.5em_norel,480,478,478,480,480,0,215,0,0,0,0
+legacy,True,class_0.5em,363,363,363,480,480,0,215,140,140,126,0
+legacy,True,class_1em,350,350,350,480,480,0,215,138,138,121,0
+legacy,True,class_2em,324,324,324,480,480,0,215,133,133,112,0
+legacy,True,field,112,112,112,480,480,0,215,20,20,0,0
+legacy,True,class_0.5em_norel,480,478,478,480,480,0,215,0,0,0,0

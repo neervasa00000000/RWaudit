@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "byte_identical_source_files": 536,
+  "syntax_all_python_files": true,
+  "registry_slots": 480,
+  "primary_types": {
+    "T1": 56,
+    "T2": 57,
+    "T3": 309
+  },
+  "name_strings_replaced_by_salted_hashes": true,
+  "review7_original_checksums_verified": 496,
+  "all_files_below_github_file_limit": true
+}

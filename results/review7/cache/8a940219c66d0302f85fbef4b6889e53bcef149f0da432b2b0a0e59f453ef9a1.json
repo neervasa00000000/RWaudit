@@ -1,0 +1,20 @@
+{
+  "scores": [],
+  "checks": [],
+  "outside": [],
+  "statuses": [
+    {
+      "split": "thread1",
+      "cohort": "primary",
+      "slot_hash": "581d2f78c45a5666180fda6437125ab39d187c686532d6694121252454af1b1f",
+      "context_hash": "b71db279956c8a70936829a5753a4faeb584a1d08e4641997ea095b6135ef445",
+      "doc_hash": "06bdb677de1f38229dde2182d94f3de2ae8b2324d46f339e9bb0d6eef68eaa51",
+      "name_hash": "1cd60b6e1994f39c27c4f3042d83d151b0cfbe08313f233509cb853f5c3aeba8",
+      "slot_type": "T3",
+      "family": "Arial/Helvetica",
+      "status": "no_embedded_program",
+      "feasible": 0,
+      "legacy_room_origin": false
+    }
+  ]
+}

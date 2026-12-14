@@ -1,0 +1,12 @@
+setting,value,source_file
+endpoint,POST /api/v1/security/auto-redact,scripts/stirling_redact.sh; scripts/rw_28_thread1_run.py
+installed_application_version,3.5.0,results/env.json
+installed_jpdfium_version,1.3.2,installed /app/lib/jpdfium-1.3.2.jar
+engine_route,JPDFium first; PDFBox service fallback on native failure; no per-slot engine label saved,v3.5.0 RedactController.java
+padding_values,0 and 3 PDF points,scripts/stirling_redact.sh; scripts/rw_28_thread1_run.py
+explicit_options,useRegex=false; wholeWordSearch=true; redactColor=#000000; convertPDFToImage=false; listOfText=synthetic Census name list,scripts/stirling_redact.sh; scripts/rw_28_thread1_run.py
+controller_options,caseSensitive from request; removeContent=true; normalizeFonts=false; fixToUnicode=false; glyphAware=true; ligatureAware=true; bidiAware=true; graphemeSafe=true; sanitizeStructure=false; redactMetadata=true,v3.5.0 RedactController.java
+fallback_text_removal_mode,false,v3.5.0 RedactController.java
+manual_0.9_factor,only when isTextRemovalMode=true; not used by this auto fallback,v3.5.0 ManualRedactionService.java
+native_padding_source,v1.3.2 pinned source expands left/bottom/right/top by padding; saved 0/3 geometries nevertheless coincide,"JPDFium v1.3.2 commit f219c3f638ff4d72f9b310ae38da934f81105a47, native/bridge/src/jpdfium_redact_pattern.cpp:694-697"
+observed_effect,no width OR height change in matched saved 0/3 observations,a1_padding_deltas.csv

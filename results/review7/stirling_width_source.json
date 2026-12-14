@@ -1,0 +1,23 @@
+{
+ "tag": "v3.5.0",
+ "manual_file": "app/core/src/main/java/stirling/software/SPDF/controller/api/security/ManualRedactionService.java",
+ "padding_multiplier_line": 36,
+ "padding_multiplier": 0.6,
+ "padding_added_lines": [
+  164,
+  165,
+  166
+ ],
+ "padding_in_height_line": 185,
+ "width_factor_line": 37,
+ "width_factor": 0.9,
+ "width_applied_lines": [
+  172,
+  173
+ ],
+ "width_applied_when": "isTextRemovalMode",
+ "controller_file": "app/core/src/main/java/stirling/software/SPDF/controller/api/security/RedactController.java",
+ "controller_padding_line": 229,
+ "controller_fallback_line": 298,
+ "controller_fallback_text_removal": false
+}

@@ -1,0 +1,4 @@
+split,cohort,policy_actions,unique_original_rectangles,widen_actions,relayout_actions,confirmed_semantic_nonredaction_count
+thread0,primary,46,12,41,6,not manually labelled
+thread1,primary,4,1,4,0,not manually labelled
+thread1,unfit_t1,4,1,4,0,not manually labelled

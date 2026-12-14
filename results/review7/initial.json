@@ -1,0 +1,15 @@
+{
+  "started_utc": "2026-12-13T13:17:53.016930+00:00",
+  "branch": "v2-experiments",
+  "refs": [
+    "refs/heads/main,6cd26fcb468237dbbef32d6c981cb4502abe64a4",
+    "refs/tags/V1,6cd26fcb468237dbbef32d6c981cb4502abe64a4",
+    "refs/tags/paper-v5.7,984c3013075c8dda061adb39e5ea689b2790c46b",
+    "refs/tags/v1.0-manuscript,0c9397a64960183b2956b14edbefaafc9d264b61",
+    "refs/tags/v1.1-artifact,d8d15a531318cfe659e1fd5091f294ab4718ae6f",
+    "refs/tags/v1.2-artifact,a71fac683afa6f3ae8a3218e33a046dc3cab9d21",
+    "refs/tags/v1.3-artifact,b0f4199fb60d3e37e44fc3821a4bfad5e073126b"
+  ],
+  "paper_sha256": "56f1cf7d2f48de1418ba54d0c770c9a1ba7dba3b673c64664c1c7a3ab19561b8",
+  "legacy_room_origin": "both modes planned; no held-out rerun before amendment"
+}

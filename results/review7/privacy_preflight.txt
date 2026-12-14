@@ -1,0 +1,4 @@
+scanner_equivalence_cases 21
+reviewed_allowlist_entries 4
+files 471 name_hits 0 email_hits 0 place_hits 0
+hits 0

@@ -1,0 +1,11 @@
+{
+  "approved_client_date": "2026-12-13",
+  "sealed_utc": "2026-12-12T14:53:42.787955+00:00",
+  "prereg_sha256": "ba661964ac502e1566a9b1480046026fd203afc38fcef62f409c41f9310809a6",
+  "offsets_sha256": "deb50e25e12ed5ac1bce18d25d843bcb8b296065211728e20061aa94974156a0",
+  "thread1_accessed_at_seal": false,
+  "max_slot_instances": 1200,
+  "max_source_documents_opened": 400,
+  "execution": "local_mac",
+  "budget_aud": 0
+}

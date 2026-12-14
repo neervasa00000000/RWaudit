@@ -1,0 +1,7 @@
+input_open
+repair_start
+remove_old start 14.07
+remove_old end 18.08
+apply start 18.08
+apply end 18.51
+repair_finished 362 32.82

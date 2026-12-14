@@ -1,0 +1,5 @@
+{
+  "source": "\"\"\"Resume only unfinished document tasks with an equivalent diagnostic checker.\"\"\"\nimport run\nfrom fast_verify import compare_outside_fast\nrun.compare_outside=compare_outside_fast\nif __name__=='__main__':run.main()\n",
+  "sha256": "126e9e21c70e2f029f2e702020b1ac8b015ec2681e61ae84a13aff9d8bbc2a39",
+  "legacy_room_origin": "both modes"
+}

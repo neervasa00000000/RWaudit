@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "frozen_hashes_verified": true,
+  "prereg_after_hash": "36b4239b15efdd6cb08076e709dfc8ccee94a599e3893ea1d1b87dc42071a622",
+  "branch": "v2-experiments",
+  "main_and_all_tags_unchanged": true,
+  "paper_unchanged": true,
+  "no_commit_push_stash_repo_creation": true,
+  "salted_identifiers_verified": true,
+  "salt_exported": false,
+  "main_checks": 4800,
+  "one_bar_postconditions_passed": true,
+  "no_relayout_control_onebar_failures": 4,
+  "orchestration_task_exceptions": "at least one: production-only postcondition was incorrectly imposed on the known multi-box observational control; corrected and original failure retained",
+  "legacy_room_origin": "both modes",
+  "osf_registration_created": false
+}

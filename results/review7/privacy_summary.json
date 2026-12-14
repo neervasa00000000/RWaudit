@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "files_scanned": 759,
+  "name_hits": 0,
+  "email_hits": 0,
+  "place_hits": 0,
+  "detector_equivalence_cases": 21,
+  "scoped_entries": 4,
+  "distinct_reviewed_words": 3,
+  "new_exempt_words": 0,
+  "legacy_room_origin": "both modes"
+}

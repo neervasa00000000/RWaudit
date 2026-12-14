@@ -1,0 +1,14 @@
+{
+  "selection": 20261212,
+  "insertion": 20261212,
+  "unrestricted_control_offset": 1000000000,
+  "document_multiplier": 10007,
+  "x0_multiplier": 10,
+  "attack_document_multiplier": 100003,
+  "attack_slot_multiplier": 17,
+  "bootstrap_seed": 20261213,
+  "bootstrap_resamples": 2000,
+  "algorithm": "insertion seed = 20261212 + cohort offset + doc_index * 10007 + int(x0 * 10)",
+  "fit_rule": "T1/T2 primary width <= room_pt + 0.05; T3 maximum five draws",
+  "no_redraws": "Accepted assignments are represented by salted hashes; private mapping and salt are excluded."
+}

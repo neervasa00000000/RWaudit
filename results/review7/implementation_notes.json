@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-12-14T01:27:35.157880+00:00",
+  "legacy_room_origin": "both modes",
+  "frozen_scoring_and_shaping_code_preserved": true,
+  "table_formatting_code_written_after_seal": true,
+  "numerical_estimator_code_frozen_before_run": true,
+  "d4_correction_reason": "raw scorer applied outcome feasibility to nongeometric ambiguity refusals and tested assigned rather than detected T3 for one overflow branch; corrected table will honor the sealed rule and retain raw scores",
+  "d4_correction_changes_parameters": false,
+  "harfbuzz_language_note": "buffer guesses direction/script/language; Latin LTR inferred, explicit English language was described in prose but not forced in the API",
+  "osf_registration_created": false,
+  "external_network_requests": 0,
+  "local_stirling_network": "historical synthetic regression tests only",
+  "pre_run_failures": [
+    "initial local helper module name collided with benchmark common package; renamed before seal",
+    "initial synthetic historical suite blocked by sandbox localhost permissions; complete suite passed after local-container approval"
+  ],
+  "worker_crashes_so_far": 0,
+  "secondary_bits_note": "Frozen wrapper conditions the candidate prior normalizer on feasibility, unlike original bin attack; primary recovery/lift metrics are unaffected. Raw bits differences are disclosed and not used for old/fixed information claims.",
+  "control_verification_correction_utc": "2026-12-14T02:05:28.846724+00:00",
+  "control_verification_correction": "frozen harness incorrectly rejected the known multi-box no-relayout observational control; retain control unchanged, report verification counts, apply strict gate only to production repair policies",
+  "new_policy_or_threshold_changes": false,
+  "detector_reuse_note": "saved exact PDFs and assignments reused; deterministic detector annotations regenerated from unchanged detector/classifier code, rather than loading a serialized old detector cache; all legacy main metrics reproduce exactly",
+  "postprocessing_validation_note": "one checksum verifier was started before the final scan output existed and failed with a missing temporary log; no research data changed; final validation is sequenced after scan and checksum completion",
+  "export_path_hygiene_correction": "extra export validation found a hardcoded local-home prefix in the sanitizer source; replaced with dynamic Path.home(), without changing research data or detector exemptions"
+}

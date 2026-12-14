@@ -1,0 +1,20 @@
+{
+  "scores": [],
+  "checks": [],
+  "outside": [],
+  "statuses": [
+    {
+      "split": "thread1",
+      "cohort": "primary",
+      "slot_hash": "090e34f279700e62387e2145983ed7099e14e8535216885e86803f4a205c9046",
+      "context_hash": "e978f1af7fb083ce24ac6f2e18e450eb91315a42423f0551a0ab301448f15ca0",
+      "doc_hash": "5c6eb8c00cbeef3a1e5f7f3e1018d187ee5d4897e4908c39b1c7d58c1ae85cfb",
+      "name_hash": "7b53784a5bd921ca5b67b3984f9c2a6dadb5df75a05e8e059a693366df4c9c88",
+      "slot_type": "T3",
+      "family": "Times/Times New Roman",
+      "status": "no_embedded_program",
+      "feasible": 0,
+      "legacy_room_origin": false
+    }
+  ]
+}

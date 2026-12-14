@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "synthetic_fixture": true,
+  "slots": 1,
+  "hash_only_output": true,
+  "existing_output_refused": true,
+  "no_source_corpus_used": true
+}

@@ -1,0 +1,15 @@
+{
+  "source": "results/review5/benchmark_step_cells.csv",
+  "sha256": "e05083ac4ff69e14ae8655dea49a5d407c83f18352433750453db297a7e59a9a",
+  "cells": 72,
+  "lists": 4,
+  "fonts": 6,
+  "sizes": [
+    12,
+    16,
+    24
+  ],
+  "transformation": "byte-identical",
+  "manuscript_mapping": "PROVISIONAL: exact Table 1 caption/manuscript version was not supplied; verified benchmark data are provided without claiming confirmed manuscript correspondence",
+  "pending": "Confirm the Table 1 caption before citing this filename as the final manuscript mapping"
+}

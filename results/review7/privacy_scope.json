@@ -1,0 +1,8 @@
+{
+  "original_scoped_entries": 3,
+  "additional_historical_file_scopes": 1,
+  "distinct_reviewed_words": 3,
+  "new_exempt_words": 0,
+  "reason": "sealed historical bytes cannot be altered; exact existing reviewed occurrence gains only an explicit file scope",
+  "historical_context_sha256": "9e64b96943375ab59eb46302f31054a6edb0a6d4823a42b9cbe84812b15c83e4"
+}

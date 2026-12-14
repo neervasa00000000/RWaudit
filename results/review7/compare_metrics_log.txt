@@ -1,0 +1,1 @@
+Paired embedded-metric and same-slot insertion comparisons complete

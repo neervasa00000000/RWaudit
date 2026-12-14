@@ -1,0 +1,31 @@
+family,variant,channel,n,base14_minus_liberation,within_five_pp,legacy_room_origin,weighting
+Arial/Helvetica,pymupdf,g1,45,0.0,True,False,natural_type_weighted within family
+Arial/Helvetica,pymupdf,g2,45,0.0,True,False,natural_type_weighted within family
+Arial/Helvetica,class_0.5em,g1,45,0.0,True,False,natural_type_weighted within family
+Arial/Helvetica,class_0.5em,g2,45,0.0,True,False,natural_type_weighted within family
+Arial/Helvetica,class_1em,g1,45,0.0,True,False,natural_type_weighted within family
+Arial/Helvetica,class_1em,g2,45,0.0,True,False,natural_type_weighted within family
+Arial/Helvetica,class_2em,g1,45,0.0,True,False,natural_type_weighted within family
+Arial/Helvetica,class_2em,g2,45,0.0,True,False,natural_type_weighted within family
+Arial/Helvetica,field,g1,45,0.0,True,False,natural_type_weighted within family
+Arial/Helvetica,field,g2,45,0.0,True,False,natural_type_weighted within family
+Courier/Courier New,pymupdf,g1,7,0.0,True,False,natural_type_weighted within family
+Courier/Courier New,pymupdf,g2,7,0.0,True,False,natural_type_weighted within family
+Courier/Courier New,class_0.5em,g1,7,0.0,True,False,natural_type_weighted within family
+Courier/Courier New,class_0.5em,g2,7,0.0,True,False,natural_type_weighted within family
+Courier/Courier New,class_1em,g1,7,0.0,True,False,natural_type_weighted within family
+Courier/Courier New,class_1em,g2,7,0.0,True,False,natural_type_weighted within family
+Courier/Courier New,class_2em,g1,7,0.0,True,False,natural_type_weighted within family
+Courier/Courier New,class_2em,g2,7,0.0,True,False,natural_type_weighted within family
+Courier/Courier New,field,g1,7,0.0,True,False,natural_type_weighted within family
+Courier/Courier New,field,g2,7,0.0,True,False,natural_type_weighted within family
+Times/Times New Roman,pymupdf,g1,62,0.0,True,False,natural_type_weighted within family
+Times/Times New Roman,pymupdf,g2,62,0.0,True,False,natural_type_weighted within family
+Times/Times New Roman,class_0.5em,g1,62,-0.01280381944444442,True,False,natural_type_weighted within family
+Times/Times New Roman,class_0.5em,g2,62,-0.01280381944444442,True,False,natural_type_weighted within family
+Times/Times New Roman,class_1em,g1,62,0.0,True,False,natural_type_weighted within family
+Times/Times New Roman,class_1em,g2,62,0.0,True,False,natural_type_weighted within family
+Times/Times New Roman,class_2em,g1,62,0.0,True,False,natural_type_weighted within family
+Times/Times New Roman,class_2em,g2,62,0.0,True,False,natural_type_weighted within family
+Times/Times New Roman,field,g1,62,0.0,True,False,natural_type_weighted within family
+Times/Times New Roman,field,g2,62,0.0,True,False,natural_type_weighted within family

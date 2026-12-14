@@ -1,0 +1,21 @@
+{
+  "source_branch": "v2-experiments",
+  "original_repository_modified": false,
+  "tool_modules_byte_identical": true,
+  "path_adapters": [
+    "scripts/rwlib.py",
+    "tests/test_rwaudit.py",
+    "tests/test_room.py",
+    "tests/test_support.py"
+  ],
+  "extracted_function_bodies_unchanged": true,
+  "public_registry_slots": 480,
+  "original_snapshot_bytes_unchanged": true,
+  "publication_separate_from_study": true,
+  "privacy_scope": "complete package, original inserted-name scanner semantics plus path/media checks",
+  "fresh_regression_groups_passed": 15,
+  "fresh_replay_tables_passed": 11,
+  "fresh_replay_primary_identities_passed": 24,
+  "packaging_test_initial_sandbox_localhost_failure": true,
+  "table1_manuscript_mapping": "provisional pending caption"
+}

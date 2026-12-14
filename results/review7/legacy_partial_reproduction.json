@@ -1,0 +1,9 @@
+{
+  "checked_attack_channel_rows": 13770,
+  "mismatches_by_metric": {
+    "bits": 338
+  },
+  "scope": "partial completed checkpoints only; full final comparison still required",
+  "legacy_room_origin": true,
+  "recorded_utc": "2026-12-14T01:50:08.366104+00:00"
+}

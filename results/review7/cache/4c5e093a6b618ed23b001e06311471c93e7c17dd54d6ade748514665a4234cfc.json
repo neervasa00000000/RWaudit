@@ -1,0 +1,33 @@
+{
+  "scores": [],
+  "checks": [],
+  "outside": [],
+  "statuses": [
+    {
+      "split": "thread1",
+      "cohort": "primary",
+      "slot_hash": "9644793da332fa9c99d29fb678865e3b46e26a44ad9015b723f4977add2dd0d7",
+      "context_hash": "bc60e570d549b9859d1565a8b45c8a4efc5a6f316ac146c714de5647727ba0ad",
+      "doc_hash": "f5f394ecf7a6284beeb261b44698198f3a847d7bf687d0e86388ea4a6cbd651e",
+      "name_hash": "649f1366fa7d1f71e202109c955d566b2c1499f153f460fb01b498e66318c22e",
+      "slot_type": "T1",
+      "family": "Courier/Courier New",
+      "status": "no_embedded_program",
+      "feasible": 0,
+      "legacy_room_origin": false
+    },
+    {
+      "split": "thread1",
+      "cohort": "primary",
+      "slot_hash": "c69b1ebc9853954952a7ea15bfb0b179cf3ddcbae1c022f82a7fb196c8ed5640",
+      "context_hash": "6cdad33ea783dfe7861e1346eac04fdbfe8900253029aed20a4d3a763126500a",
+      "doc_hash": "f5f394ecf7a6284beeb261b44698198f3a847d7bf687d0e86388ea4a6cbd651e",
+      "name_hash": "2bc0f0f6ef98cddcef296a826dfe344c91791d82640dd6db778690ce7f6ed29b",
+      "slot_type": "T3",
+      "family": "Courier/Courier New",
+      "status": "no_embedded_program",
+      "feasible": 0,
+      "legacy_room_origin": false
+    }
+  ]
+}

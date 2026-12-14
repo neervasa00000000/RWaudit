@@ -1,0 +1,46 @@
+{
+  "scores": [],
+  "checks": [],
+  "outside": [],
+  "statuses": [
+    {
+      "split": "thread1",
+      "cohort": "primary",
+      "slot_hash": "73eb673357006740a0338647b1ca06a1be66d83025667aa4baa84773c9f52892",
+      "context_hash": "917f774f6e3ebb51cf258e649c35e5440a0358f1f0185390580abdd6950a5fa5",
+      "doc_hash": "8a724a36c12497d83dc7050e851d632e3728e1f82f3519471a0a2d39f634be77",
+      "name_hash": "85ae571443f2e4f91280b14128bfb90407eb9dc8051935630e8c2f5185f297fd",
+      "slot_type": "T3",
+      "family": "Courier/Courier New",
+      "status": "no_embedded_program",
+      "feasible": 0,
+      "legacy_room_origin": false
+    },
+    {
+      "split": "thread1",
+      "cohort": "primary",
+      "slot_hash": "cc62102751e8a3b7006f5c5c22161925e656d4f3140c8a877e32e6903644ee94",
+      "context_hash": "43a7b7001844ebad02e13c35221b408bed09f1008d11094687cceeb6184d603a",
+      "doc_hash": "8a724a36c12497d83dc7050e851d632e3728e1f82f3519471a0a2d39f634be77",
+      "name_hash": "98d450f210914c6c0c074c2a89269c9814caa31ac3767a7eb09596035914d4c6",
+      "slot_type": "T3",
+      "family": "Courier/Courier New",
+      "status": "no_embedded_program",
+      "feasible": 0,
+      "legacy_room_origin": false
+    },
+    {
+      "split": "thread1",
+      "cohort": "primary",
+      "slot_hash": "d2304cbb29b8aca1f017820c03577b0fb193ca7e42067b21ec97df2db394ee72",
+      "context_hash": "d926fab4a314c5748b5e6957a334e0fe989f3dc801143e609fe64bda54960500",
+      "doc_hash": "8a724a36c12497d83dc7050e851d632e3728e1f82f3519471a0a2d39f634be77",
+      "name_hash": "90d12801a4d2a277771dfdcb713cbe4bd56e77cad1e7f7492c8fb6ca21039967",
+      "slot_type": "T3",
+      "family": "Courier/Courier New",
+      "status": "no_embedded_program",
+      "feasible": 0,
+      "legacy_room_origin": false
+    }
+  ]
+}

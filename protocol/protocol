@@ -1,0 +1,352 @@
+# Pre-registration: real-world redaction leak, development split
+
+Current authorization: the thread-1 protocol at the end of this file supersedes
+the historical "not approved" notes below. It is sealed before any thread-1 access.
+
+This file locks the procedure before the held-out split is opened. Thread 0 is the development split. Every number from thread 0 is exploratory. Confirmatory tests run only on thread 1, which has not been downloaded or opened. The 1,200-slot / 400-document stop applies to thread 1 only.
+
+The product name is rwaudit. No personal names are stored outside `data_raw/`. Inserted surnames are integer indexes into the census list.
+
+## Data and fonts
+
+- Source: Digital Corpora GovDocs1 thread 0 only. Zip sha256 `662343a0725b350d1d37496b8d2a53ee85bfa27a48e05209ddd8d3de5163e84a`.
+- Census prior: first 50,000 alphabetic rows of `Names_2010Census.csv`, weight proportional to count, Title case. Seed `20261212`.
+- Families kept after calibration (median absolute percent error of model width versus glyph width at most 0.5 percent, cap 2,000 spans, per-family floor 500): Arial/Helvetica, Times/Times New Roman, Courier/Courier New. Model files are Liberation Sans, Serif, and Mono (Regular, Bold, Italic, BoldItalic). Calibri and Cambria had no spans in thread 0, so Carlito and Caladea are not used.
+- A subset prefix of six uppercase letters before `+` is stripped before the family map.
+
+## Slot sample (locked on thread 0)
+
+- Page kept if it has at least 50 words, rotation 0, and the file opens without a password.
+- Candidate token: alphabetic, 3–14 letters, Title case, horizontal, size 8–14 pt, family in the kept set. Tokens that overlap an existing dark vector box by more than 20 percent of the token area are dropped.
+- At most 3 slots per document, at most one slot per text line (same page and baseline rounded to 1 pt). Documents are shuffled with seed `20261212`. The next slot prefers the type that is currently rarest, so the three types stay near equal.
+- Types, in order:
+  - T2 if the previous word ends with `:`, or the token sits inside ruled lines, or the gap to the next glyph is at least 2.0 em.
+  - T3 if the next glyph is within 1.5 em.
+  - T1 if there is no glyph to the right and the token is not a colon label and not inside ruled lines.
+  - A gap from 1.5 em to 2.0 em is T2.
+- Column right edge: nearest vertical rule to the right of the slot, otherwise the page right edge minus 72 pt.
+- A gap slot (no drawn box) is a hole at least `max(3 pt, 0.75 em)` wide and between 0.6 and 2.0 times the median line height. For a gap, the next glyph sits on the right edge, so the edge gap is about 0 and the type is T3 unless a colon or a rule says T2, or the hole is at end of line (T1).
+
+## Insertion
+
+- T1 and T2: one draw from names whose model width is at most `room_pt + 0.05`. `room_pt` is the distance from the token origin to the next glyph or the column right edge. The attacker uses the same restricted list.
+- T3: up to 5 draws from the full 50,000-name prior. The line is skipped if the relaid end would pass the page right edge minus 72 pt. That margin is the page margin, not a nearer vertical rule. Skip reasons are counted. The T3 attacker prior is unrestricted.
+- The original token is removed with a white redaction (`images=0`, `graphics=0`, `text=0`). The surname is inserted with the token's mapped font, at the same size and baseline. On T3 the following words are reinserted so the next word starts one space after the name.
+- Ground truth stores document index, page, inserted rectangle, type, font, size, and name index. It does not store the original token or the name string.
+
+## Tools
+
+- `pymupdf`: black redaction on exact character hits that overlap the inserted rectangle by more than 30 percent of the hit area. `apply_redactions(images=0, graphics=0, text=0)`.
+- `stirling_pad0` and `stirling_pad3`: Stirling-PDF 3.5.0 auto-redact, `customPadding` 0 and 3, `convertPDFToImage=false`, whole word, not a regex. Source at tag v3.5.0 adds custom padding to box height (`ManualRedactionService.java` lines 164–166 and 185) and multiplies text-removal width by 0.9 only when `isTextRemovalMode` is true (lines 172–173). The live primary path is JPDFium. The Part A measurement on one name was pad 0 width = pad 3 width = 22.416 pt, model width 24.006 pt, ratio 0.934. The attack does not divide by 0.9 and does not add a fitted offset.
+- `pdfredactor`: the inserted surname is replaced with the fixed string `XXXXX`. pdfrw cannot read some compressed GovDocs streams. The input is rewritten by PyMuPDF with `deflate=False` first. Documents that still raise are counted as tool failures and are left out of that tool's attack rows. qpdf is not used.
+
+## Attack
+
+- Observation order: dark vector box with IoU at least 0.1 against the inserted rectangle; else a gap slot on the same line that overlaps in x; else a placeholder word that overlaps the rectangle; else no observation.
+- G1 width is the observed box, gap, or placeholder width. Candidates are names within ±0.25 pt. No constant is fitted on thread 0.
+- G2 on T3 is `next_glyph_x - box_x0 - space_width` when a next glyph exists. G2 on T1 and T2 uses the same width as G1.
+- Rank by prior. Ties broken by `numpy` Generator seeded with `20261212 + doc_index * 100003 + slot_index * 17 + tool_index`.
+- Pointwise bits are `-log2(match prior mass / allowed prior mass)`.
+- The font is the neighbour's mapped font, or the token font if the neighbour has no map.
+- Calibrating attacker (PyMuPDF outputs only): least squares per-letter advances from visible words on the same page that do not overlap the slot. Requires at least 8 words and 4 distinct letters. Predicted name widths are ranked against the same G1 box. H5 compares this top-10 to the font-file attacker.
+
+## Auditor and fix
+
+- Detection on PyMuPDF outputs uses vector boxes and gap slots, not the 150 dpi image pass. A detection matches a ground-truth rectangle at IoU at least 0.5. Other dark rectangles on the page count as false positives.
+- Vector box rules: filled, luminance at most 0.25, width at least 3 pt, height between 0.6 and 2.0 times the median line height, not a full-page mark. Image rules (not used in this development audit): 150 dpi, pixels below 64, fill ratio at least 0.95, same size limits. Merge: if IoU is at least 0.3, keep the vector rectangle.
+- Auditor bits are the channel mutual information from the exact-width model, not the realized pointwise attack bits.
+- Fix policies, applied to each PyMuPDF output, only on pages that contain a synthetic slot, image detection off: class width 0.5 em, 1 em, and 2 em, and field width with `field_pt = 10000` (the implementation caps at the available room). T3 may move the following words. If the room is shorter than the class width, the box uses the whole room and is flagged `field_box`. If the room is shorter than the name span, or a T3 shift would cross the column, the action is `needs_source_fix` and that slot is not modified.
+- A separate `class_0.5em_norel` draw paints the class-width box and does not move words. That is the H2 contrast.
+- Extra area is `area_ratio = new width / old width`. Verify counts residual inserted-name text. Expected verify failures: 0.
+
+## Hypotheses
+
+These are the confirmatory statements for thread 1. On thread 0 the same contrasts are computed and labelled exploratory.
+
+- H1. On T3 slots, G2 leak is greater than G1 leak (the next word adds information).
+- H2. On T3 slots, a width class without re-layout does not reduce G2 leak.
+- H3. rwaudit fix lowers G2 leak on slots it fixes, with 0 residual-text failures.
+- H4. `stirling_pad3` leaks the same as `stirling_pad0` (constant padding hides nothing).
+- H5. The calibrating attacker's G1 top-10 is within 5 percentage points of the font-file attacker's.
+
+## Statistics
+
+- Proportions: 95 percent score interval with z = 1.96.
+- Means (bits): document-level cluster bootstrap, 2,000 draws, seed `20261212`, percentile 2.5 and 97.5.
+- Top-10 contrasts: exact-not-required McNemar. If there are no discordant pairs, p = 1.
+- Bit contrasts: Wilcoxon signed-rank, two-sided, zeros dropped. p is missing if fewer than 10 non-zero pairs.
+- Holm adjustment inside each family: tools, channels, fix policies.
+- Thread 0 p-values are exploratory. They are not a licence to change the thresholds above before thread 1.
+
+## Amendment, 12 December 2026
+
+Thread 0 stays exploratory. This amendment records review measurements. It does not open thread 1. It is not the locked procedure for a later split until it is accepted.
+
+Primary attack metrics are top-1, top-10, and whether the true name is inside the ±0.25 pt window. Bits stay secondary, because a wrong width can still have a high bit value.
+
+After a fix, slots are split by action. `fixed` means `fixed_inplace` or `relaid_out`. `refused` means `needs_source_fix`. The two groups are scored separately. A refused slot is not pooled with a slot the fix changed.
+
+Tool-aware attacker, for Stirling padding 0, Stirling padding 3, and pdf-redactor: split documents in half with seed `20261212`. The median of (observed width minus model width) on the first half is the tool offset. That constant is subtracted from the observed width on the second half, and the ±0.25 pt attack is repeated there. The follow-name channel on T3 is not shifted by the box offset, because that width is the distance to the next glyph. The same offset is used for padding 0 and padding 3 only if the two medians match. This comparison was specified after the uncorrected Stirling boxes missed the window, so on thread 0 it is exploratory.
+
+`verify_failures` count inserted-name glyphs that overlap the synthetic slot rectangle. `relayout_mismatch` counts synthetic T3 slots whose following-word sequence changed after a relayout. Other dark rectangles on the page are not included. A string that appears elsewhere on the page is counted separately and is not a verify failure.
+
+Detection on PyMuPDF output: the precision of 0.030 counts every wide word gap on the page. Gap slots are 17,260 of 17,419 false positives. Dropping vector boxes wider than 8 em, or vector boxes that still contain 3 glyphs, removes about 19 false positives and does not raise precision. Scoring drawn boxes only, and not gaps, leaves precision 0.774 and recall 0.982 on this split (`results/rw_auditor_rules.csv`, rule `boxes_only`). Gap slots stay the observation when a tool leaves a gap rather than a box.
+
+The equal-type draw is not the natural mix. `results/rw_natural_types.csv` saves every qualifying token and a capped draw (at most 3 slots, one per line, no type balancing). The attack tables remain on the balanced 556. A later split should use the capped unbalanced draw unless this amendment is rejected.
+
+Exclusions, not imputed: 23 documents (60 slots) have no pdf-redactor file because pdfrw could not parse the content stream. 1 document (3 slots) has no Stirling file for either padding because the server returned HTTP 500 and no PDF.
+
+### Second review, same date
+
+Still thread 0 only. This does not open thread 1 and is not the locked procedure for a later split until it is accepted.
+
+Prior-only baseline. The attacker has the same allowed set as the width attack and no width. T1 and T2 stay restricted to names whose model width is at most `room_pt + 0.05`. T3 uses the full prior. Names are ranked by census count. Ties use seed `20261212` plus `doc_index * 100003` plus `slot * 17`, with no tool index. Top-1 and top-10 for that ranking are in `results/rw_baseline.csv`. Lift in the tool, fix, outcome, and offset tables is the width-attack rate minus this baseline on the same slots.
+
+Relayout. Each following word is drawn again in that word's own mapped font and size. If the new face is wider than the ink that was removed, later words move by the extra width. The old words are removed with `graphics=1`. With `images=0` and `graphics=0` together, those words were left in place and a second copy was inserted, so the line no longer matched. After the rerun, `results/rw_fix_slot_checks.csv` has `relayout_mismatch` 0 for every policy (0 of 137 relaid slots at 0.5 em, 0 of 129 at 1 em, 0 of 115 at 2 em).
+
+One PyMuPDF T1 box still had six glyphs under it. `apply_redactions` had been called: the redaction annots were gone and one black box was drawn. The page has more than one content stream. The call `images=0, graphics=0, text=0` paints the box and leaves those glyphs. Copying that one page, then applying the stored rectangle with `graphics=1`, removes them. That is our script. The one PyMuPDF file was rebuilt that way. The attack table was not recomputed from the rebuilt file.
+
+Detection. Drawn boxes are the default. Gap slots are off unless the caller passes `include_gaps` (command line `--gaps`), for a tool that leaves a hole rather than a box. On this split, `results/rw_auditor_modes.csv` has boxes precision 0.774468 and recall 0.982014, and gaps precision 0.030392 and recall 0.982014.
+
+Every main table also has a `weighted` row. The weights are the natural type mix 0.080, 0.135, and 0.785. A missing type would be dropped and the remaining weights rescaled. All three types are present in these rows.
+
+### Third review, same date
+
+The width attack after a fix was reading the original tight box. That box is still drawn inside the wider bar. The reader kept the box with the highest overlap with the old rectangle, and that overlap is 1 for the inner box. On fixed slots the measured width matched the old box on every row (`results/rw_width_channel.csv`, `share_obs_eq_old`). Correlation with the true name width was about 0.999, including inside a width bin. Shuffling those widths across slots dropped top-10 to the frequency baseline (`results/rw_width_shuffle.csv`).
+
+The reader now keeps the widest box that covers the anchor. That is the outer bar. The outcome table was rescored from those widths (`results/rw_fix_by_outcome.csv`). Top-10 falls as the bar gets wider. A 2 em bar and a full field are at or under the frequency baseline, except field T1, where the bar is the column slack and that slack still correlates with the name (Spearman about 0.57) because the inserted name was drawn to fit it.
+
+The one rebuilt PyMuPDF file was scored again. The box widths are unchanged. The slot that had glyphs under the box now has none. Its top-10 is unchanged.
+
+### Fourth review, 13 December 2026: thread 0 only
+
+This is a fix bug, not only a reader bug. The third-review outer-box results did
+not establish that the old width was removed from the PDF. Those results are
+superseded by regeneration and saved-object verification in this review. Thread 1
+is not approved: do not fetch, open, sample, or run it without a separate OK.
+All results here remain exploratory; this amendment does not lock thread 1.
+
+The fix now removes the original rectangle rather than covering it. Standalone
+black rectangle content streams emitted by the redaction operation are rewritten
+only when the complete stream matches the simple rectangle-block grammar. A
+changed stream is cloned so another page sharing an xref is not changed. Other
+contained dark paths use a stroke-aware graphics erasure with no fill and text
+preserved. This handles the stroke extent and inherited miter settings that made
+covered-only erasure unreliable. Removal of following words and any residual
+slot text is separate. The text-removal annotation has no black fill; exactly one
+new bar is drawn. Saving drops unreferenced source objects (`garbage=1`). Optional
+stream deduplication and whole-file cleaning are off: a thread-0 legacy PDF
+stalled during that optional cleanup, while the required object-removal and
+single-box verification completed with unused-object collection alone.
+The no-relayout control also removes its old rectangle before drawing one new bar.
+
+Saved-PDF verification counts actual dark rectangle subpaths covering the centre
+of the original anchor, without merging nested or duplicate boxes. A compound
+graphic's enclosing bounding box is not counted as a filled rectangle. There is
+no height or IoU threshold that would hide an inner box or reject a wide field.
+Every successfully modified synthetic slot and every auditor-modified slot must
+have exactly one rectangle of the planned width (0.02 pt verification tolerance).
+Counts and failures are reported by policy and type in `results/rw_review4_box_counts.csv`.
+Ambiguous detections with no actual rectangle at their centre, an unrelated
+enclosing rectangle, or widening that would cover a second slot's anchor are
+refused as `needs_source_fix` before modifying the page. This is a structural
+single-box integrity check, not a threshold selected from attack success.
+Refusal reasons are retained in the raw details. The saved-file single-box
+postcondition must pass before `rwaudit fix` publishes its output.
+
+The adversarial reader selects the tightest rectangle covering that same anchor.
+Both G1 and the T3 following-word G2 channel are rescored from reopened fixed
+PDFs. The raw-width attacker retains the ±0.25 pt window. A second, bin-aware
+attacker keeps **all** allowed names whose widths map to the observed capped
+class, not just names whose raw width equals the bar width. The mapping is
+`min(ceil(S / C) * C, cap(S))` using the actual recorded class size. The cap is
+constant for detected T3 slots. For detected T1/T2 the current implementation
+uses remaining room, so `cap(S) = F - S`, where F is the visible span from the
+box start to the next glyph or column edge. F is reconstructed from the saved
+PDF's visible geometry; the cap is recomputed for every candidate. It must not
+be held at the value recorded for the inserted name. Candidates that would have
+required refusal (`S > cap(S) + 0.2 pt`) are excluded. A field publishes this
+cap, so the remaining-room implementation is not an ideal constant-width field.
+No fitted offset or true-name width enters the attacker's context measurement.
+The numerical observation tolerance is still 0.25 pt. On relaid T3 slots the
+bin-aware G2 attack inverts that mapping; any T3 slot not actually relaid out
+keeps the exact following-word attack because those words were not moved.
+
+Top-1, top-10, truth-in-set and additive lift over the prior-only baseline are
+reported for both attackers, each policy and T1/T2/T3, plus `all` and `weighted`
+rows in `results/rw_review4_attacks.csv`. Lift is attack rate minus baseline on
+the same successfully fixed slots, not a ratio. The baseline still uses the
+insertion-allowed set and prior defined above. Refused slots stay separate in the
+existing outcome table. The no-relayout control is labelled `box_only`, not a
+successful relayout. Weighted rates use 0.080/0.135/0.785, renormalized over types
+present in the successfully modified set; the included types and weight mass are
+reported explicitly rather than imputing a missing type.
+
+The field T1 leftover channel remains a reported finding. Its published width
+depends on remaining column slack, `P = F - S`, and the inserted name was drawn
+subject to fitting its available room. The context-aware attacker can invert
+that relation when F is visible. Removing an inner rectangle does not remove
+this channel. It is not evidence of unconditional zero leakage for the
+field policy. The correlation and same-slot attack/baseline rates are retained
+in `results/rw_review4_field_t1.json` and `results/rw_review4_report.md`.
+
+Regression tests cover duplicate stroked paths, unchanged-width replacement,
+inherited miter state, preservation of unrelated compound graphics, the tightest
+reader, low-IoU wide fields and inverse bins including capped classes. The
+page-drawing cache now checks object identity through a weak reference; recycled
+Python object IDs must not return geometry from a closed page. The full
+`tests/test_rwaudit.py` run requires the live local Stirling server and all fixture
+dependent tests to execute. The 2010 gate and aggregate-output privacy scan are
+rerun after this review. No commit or push is authorized.
+
+#### Fourth-review measurements
+
+Regenerated 556 slots in 203 thread-0 documents. There are 1,125 distinct
+main-policy auditor-fixed slot/policy instances and 556 no-relayout control
+instances. Each has exactly one bar at the planned width. The 2,760 checks in
+the object-audit report include an overlapping synthetic-fixed scope; they are
+not 2,760 independent slots. Zero missing/duplicate bars or width mismatches.
+All five policies have zero slot-scoped residual-name failures and zero relayout
+mismatches; two matching strings elsewhere are reported separately per policy.
+
+Weighted G1 rates are below; full T1/T2/T3, all, weighted and G2 rows are in
+`results/rw_review4_attacks.csv` and `results/rw_review4_report.md`. Percentages
+and additive lift are shown in percent and percentage points, respectively.
+
+| policy | fixed n | attacker | top-1 % | top-10 % | lift top-1 pp | lift top-10 pp |
+|---|---:|---|---:|---:|---:|---:|
+| class_0.5em | 314 | tightest_exact | 0.24 | 2.04 | -0.75 | -0.45 |
+| class_0.5em | 314 | bin_aware | 2.31 | 10.04 | 1.32 | 7.55 |
+| class_1em | 305 | tightest_exact | 0.00 | 1.71 | -1.03 | -0.86 |
+| class_1em | 305 | bin_aware | 2.23 | 8.98 | 1.21 | 6.41 |
+| class_2em | 290 | tightest_exact | 0.00 | 1.10 | -1.10 | -0.76 |
+| class_2em | 290 | bin_aware | 2.31 | 7.37 | 1.21 | 5.51 |
+| field | 170 | tightest_exact | 0.00 | 0.37 | -2.02 | -5.31 |
+| field | 170 | bin_aware | 11.16 | 34.21 | 9.14 | 28.54 |
+
+The field weighted row has no successfully fixed T3 slots: its T1/T2 weight
+mass is 0.215 and is renormalized. Field T1 remains exposed: bin-aware top-1 /
+top-10 is 12.87% / 40.59%, compared with baseline 2.97% / 7.92% (lifts 9.90 /
+32.67 percentage points), on 101 slots. The corrected actual-rectangle reader
+has observed-width/name-width Spearman 0.207293; the earlier widest-bbox
+correlation is superseded, but the leftover channel is not removed or hidden.
+
+Stirling was started and the full test file executed all 11 groups: 11 passed,
+0 failed, 0 skipped. The 2010 gate passed: exact 6.65431120912241 and width-only
+5.281303013132832. Final aggregate privacy-scan status is recorded in
+`results/rw_review4_validation.json`. Thread 1 remains unopened and unapproved.
+
+## Locked thread-1 protocol — approved 13 December 2026
+
+This section is written and hashed BEFORE checking for, downloading, listing or
+opening thread 1. Historical thread-0 amendments above remain the development
+record. This section controls the held-out run. No threshold, offset, sample,
+policy, seed or exclusion is adjusted after seeing thread-1 outcomes. Results
+go in separate `results/thread1/` files; the sealed PREREG is not edited afterward.
+
+### Budget, split and stopping
+
+- Digital Corpora GovDocs1 thread 1 only; the archive is read locally. All PDF
+  processing, tool servers and statistics run on this Mac. No cloud jobs, paid
+  APIs, rentals or paid services: AUD 0. The public archive download is the only
+  remote dataset transfer; documents are sent only to the localhost tool server.
+- Stop at the first of 1,200 sampled slot instances, 400 unique source PDF
+  payloads opened/attempted, or exhaustion of the archive's PDF members. Count
+  corrupt, encrypted and ineligible PDFs toward the 400-document ceiling.
+  Derivative tool PDFs are not new sampled source documents. No post-failure
+  replacement documents or slots and no scanning beyond this ceiling.
+- Sort archive PDF members, assign integer document indexes, then shuffle with
+  seed 20261212. Use the existing eligibility, font map, geometry and type rules.
+  Within each document shuffle all eligible rows with that seed, without type
+  balancing; keep at most three primary slots and one per (page, rounded baseline).
+- Reserve one additional slot instance for a paired unrestricted-name control
+  whenever a primary T1 context is selected. Both instances count toward 1,200.
+  Do not select a context if its primary/control cost would exceed the limit.
+  The control reuses the same original document and context, not an extra source
+  document. Record primary, control and combined counts separately.
+- Determine natural type weights from the capped, unbalanced PRIMARY selection
+  before inserting names or observing tool outcomes. Report the weights. In
+  addition to these `weighted` rows, give `weighted_thread0` sensitivity rows
+  with frozen weights T1/T2/T3 = 0.080/0.135/0.785. Missing types are not imputed:
+  renormalize and report included types and weight mass for each outcome group.
+
+### Names and the field T1 selection check
+
+- Primary insertion keeps the prior fit rule: T1/T2 draw once from the census
+  prior restricted to model widths <= room + 0.05 pt. T3 retains the existing
+  full-prior, at-most-five-attempt overflow rule. Seeds and model fonts stay fixed.
+- For each selected T1 context, make a separate source copy and draw ONCE from
+  the full census prior, without the width-fit rule, using seed
+  `20261212 + 1000000000 + doc_index*10007 + int(x0*10)`. Never redraw for fit.
+  Names extending beyond the nominal column/slot are retained and flagged when
+  they remain physically renderable on the page. A name extending off the page,
+  missing font, extraction failure or other insertion failure is reported; it
+  is not replaced. The original token must be removed, not overprinted.
+- Apply the same redaction and field-fix implementation to primary/control T1.
+  Compare primary/control top-1, top-10, in-window, baseline and lift for G1 AND
+  G2, separating fixed/refused slots. Also report assigned, renderable, overflow,
+  refusal and success counts on the full assigned-control denominator, and a
+  paired-context comparison. This prevents a second hidden fit-conditioned draw.
+  If physical/extraction failures prevent an unconditional rendered comparison,
+  report exactly why and how many; do not claim equivalence or a causal null.
+- Preserve the existing field implementation as a finding, not an idealized
+  repair: for detected T1/T2 its remaining-room cap can be `F-S`, not constant F.
+  The policy-aware attacker measures F from visible geometry. Report whether
+  this invertible channel persists without the name-selection fit rule; a
+  correlation change alone does not establish that the channel disappeared.
+
+### Tools, fixes and frozen attackers
+
+- Tools: PyMuPDF, Stirling padding 0 and 3, and pdf-redactor, with the same local
+  settings as thread 0. Tool failures are counted and not imputed. No retries
+  chosen from attack outcomes. One repeat is allowed only for a transient HTTP
+  or process failure, with both attempts recorded. No fresh tool downloads or
+  silent version changes after opening the split.
+- Fixes on PyMuPDF output: 0.5 em, 1 em, 2 em and the current field policy;
+  retain the 0.5 em no-relayout control. Keep the reviewed removal of the old
+  rectangle, single-bar saved-file postcondition, structural refusals and
+  slot-scoped text/relayout verification. Pages without selected slots are not
+  newly audited. Fixed, refused, unmatched, box-only and tool-failure outcomes
+  remain distinct. Never pool refusals with successful fixes to claim protection.
+- Attacker 1, `tightest_exact`: read the tightest actual dark rectangle covering
+  the anchor (no merged compound bbox); otherwise use the preregistered gap or
+  placeholder fallback. Rank raw widths within +/-0.25 pt by the census prior.
+- Attacker 2, `bin_aware`: all allowed names whose actual class/policy mapping
+  yields the observed width within 0.25 pt. Recompute candidate-dependent caps
+  (`F-S` for detected T1/T2); do not plug in the inserted name's cap. A field
+  publishes its actual cap. For a tool with no width-class mapping this is the
+  exact-width attack, explicitly labelled; it is not an invented defense bin.
+- Attacker 3, `tool_aware_offset`: subtract ONE frozen tool-specific offset,
+  then repeat the raw-width attack. Offsets are learned exclusively on thread 0
+  before this lock: seeded first-half documents, median observed G1 width minus
+  the matched font-file model width. Frozen values and training counts are in
+  `results/rw_thread1_offsets_frozen.json`, whose hash is sealed with this file:
+  PyMuPDF -0.019900 pt (271 slots), Stirling pad0/pad3 -0.67228125 pt each
+  (254 each), pdf-redactor +14.453647265625 pt (151). No fitting, recalibration,
+  cross-validation selection or offset update uses thread 1. Fixed PDFs inherit
+  the PyMuPDF offset; bin inversion and offset-only results remain distinct.
+- Preserve the main attacker's same insertion-allowed set. The unrestricted T1
+  control has the unrestricted prior. Same-slot prior-only baseline uses those
+  identical allowed names without geometry. Seed rank ties as on thread 0.
+- Report G1 and G2 for EVERY metric table. G2 uses the next glyph minus start
+  and modeled space on T3, otherwise G1. Tool offsets do not shift the T3
+  next-glyph channel. Bin inversion applies after actual relayout; an unchanged
+  T3 following-word channel uses the exact-width attack.
+
+### Metrics, reporting and validation
+
+- Primary: top-1, top-10, in-window/truth-in-candidate-set, and additive lift over
+  the same-slot baseline (percentage points). Bits are secondary and cannot
+  rescue an attack that excludes the truth. Report denominators, missing
+  observations, exclusions and fixed/refused counts by tool, policy and type.
+- Same review-4 report format, with T1/T2/T3, all, natural-weighted rows and the
+  frozen-weight sensitivity; G1/G2 sections, attacker labels, baseline and lift.
+  Give the separate T1 fit/no-fit comparison and retain the field leftover finding.
+- Existing score intervals and document-level bootstrap settings stay fixed.
+  Label small/empty type cells and missing weighted mass; no post hoc pooling.
+- Freeze a protocol hash, frozen-offset hash, source hashes and first-access
+  event before the archive is opened. Keep name strings, original PDFs, mappings
+  and per-slot private data under `data_raw/`; public results contain aggregates.
+- Run the 2010 geometry gate and the aggregate privacy scan at the end. Run the
+  complete local Stirling-backed regression file. Record pass/fail, budget and
+  stop reason. Do not commit or push.

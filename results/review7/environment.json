@@ -1,0 +1,15 @@
+{
+  "python": "3.13.2",
+  "system": "Darwin",
+  "architecture": "arm64",
+  "packages": {
+    "PyMuPDF": "1.27.2.2",
+    "numpy": "2.3.4",
+    "scipy": "1.17.1",
+    "fonttools": "4.62.1"
+  },
+  "harfbuzz_version": "15.1.0",
+  "harfbuzz_sha256": "1ac11a4968852f43b49086c33485001136bc5db2705f6bf0fcd6e21e6011e4cc",
+  "legacy_room_origin": "both modes",
+  "spend_aud": 0
+}

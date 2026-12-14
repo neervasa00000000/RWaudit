@@ -1,0 +1,7 @@
+{
+  "primary_metrics_exact": true,
+  "all_metrics_including_bits_exact": false,
+  "mismatches": 400,
+  "primary_metric_mismatches": 0,
+  "legacy_room_origin": true
+}

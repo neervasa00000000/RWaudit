@@ -1,0 +1,10 @@
+hypothesis,scope,status,legacy_short_room,fixed_short_room,fit_refusal_rate,unrestricted_refusal_rate,starting_count_38_reproduced,weighting,legacy_room_origin,delta,lo,hi,lift,within_context_range,strict_mismatch_fall_cells,base14_within_five_cells,embedded_highest_cells,cells
+H1,class_0.5em,supported,37,0,0.0,0.1206896551724138,False,unweighted counts and T1 rates,both modes,,,,,,,,,
+H3_class_effect,class_0.5em,not_supported,,,,,,natural_type_weighted,both modes,-0.030303419682017545,-0.049290904472554666,-0.014184378694505255,,,,,,
+H1,class_1em,supported,37,0,0.0,0.1206896551724138,False,unweighted counts and T1 rates,both modes,,,,,,,,,
+H3_class_effect,class_1em,not_supported,,,,,,natural_type_weighted,both modes,-0.03229081003289473,-0.05119109707873815,-0.015534803012112812,,,,,,
+H1,class_2em,supported,37,0,0.0,0.1206896551724138,False,unweighted counts and T1 rates,both modes,,,,,,,,,
+H3_class_effect,class_2em,not_supported,,,,,,natural_type_weighted,both modes,-0.030303419682017545,-0.04941769310986779,-0.01372549869345935,,,,,,
+H3_class_difference,2 em minus 1 em,supported,,,,,,natural_type_weighted,False,0.007419773217555417,-0.01549877746389784,0.031115363038935903,,,,,,
+H2,fixed field primary assigned T1/T2 and synthetic name-redraw regression,supported,,,,,,"natural_type_weighted, represented T1/T2 only",False,,0.0,0.0,0.0,0.0,,,,
+H4,all embedded end-to-end policy/channel cells,directionally_supported_all_cells,,,,,,natural_type_weighted,False,,,,,,10,10,10,10

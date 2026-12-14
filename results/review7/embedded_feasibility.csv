@@ -1,0 +1,26 @@
+slot_type,family,status,font_feasible,n,legacy_room_origin,weighting
+T1,Arial/Helvetica,missing_name_glyphs,0,2,False,unweighted counts
+T1,Arial/Helvetica,no_embedded_program,0,17,False,unweighted counts
+T1,Arial/Helvetica,rendered,1,5,False,unweighted counts
+T1,Courier/Courier New,no_embedded_program,0,3,False,unweighted counts
+T1,Courier/Courier New,rendered,1,3,False,unweighted counts
+T1,Times/Times New Roman,missing_name_glyphs,0,1,False,unweighted counts
+T1,Times/Times New Roman,no_embedded_program,0,16,False,unweighted counts
+T1,Times/Times New Roman,rendered,1,9,False,unweighted counts
+T2,Arial/Helvetica,missing_name_glyphs,0,5,False,unweighted counts
+T2,Arial/Helvetica,no_embedded_program,0,9,False,unweighted counts
+T2,Arial/Helvetica,rendered,1,10,False,unweighted counts
+T2,Courier/Courier New,missing_name_glyphs,0,3,False,unweighted counts
+T2,Courier/Courier New,no_embedded_program,0,4,False,unweighted counts
+T2,Times/Times New Roman,missing_name_glyphs,0,3,False,unweighted counts
+T2,Times/Times New Roman,no_embedded_program,0,14,False,unweighted counts
+T2,Times/Times New Roman,rendered,1,9,False,unweighted counts
+T3,Arial/Helvetica,missing_name_glyphs,0,13,False,unweighted counts
+T3,Arial/Helvetica,no_embedded_program,0,49,False,unweighted counts
+T3,Arial/Helvetica,rendered,1,30,False,unweighted counts
+T3,Courier/Courier New,no_embedded_program,0,18,False,unweighted counts
+T3,Courier/Courier New,rendered,1,4,False,unweighted counts
+T3,Times/Times New Roman,missing_name_glyphs,0,9,False,unweighted counts
+T3,Times/Times New Roman,no_embedded_program,0,141,False,unweighted counts
+T3,Times/Times New Roman,original_name_line_overflow,1,1,False,unweighted counts
+T3,Times/Times New Roman,rendered,1,44,False,unweighted counts

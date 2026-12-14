@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "source": "synthetic Census fixture; real glyph origins read back and compared",
+  "legacy_room_origin": false,
+  "harfbuzz_sha256": "1ac11a4968852f43b49086c33485001136bc5db2705f6bf0fcd6e21e6011e4cc",
+  "features": [
+    "kern=1",
+    "liga=0",
+    "clig=0"
+  ],
+  "utc": "2026-12-13T13:37:50.189454+00:00"
+}

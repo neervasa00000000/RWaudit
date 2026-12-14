@@ -1,0 +1,10 @@
+{
+  "amendment_date_local": "2026-12-13",
+  "recorded_utc": "2026-12-13T04:05:40.899221+00:00",
+  "before_sha256": "ba661964ac502e1566a9b1480046026fd203afc38fcef62f409c41f9310809a6",
+  "after_sha256": "f852cf3d877c1e4d0b7f6c6271ba4f2e777f5b5ec69b53af613ba4651464c02f",
+  "reason": "outside review; new post-hoc exploratory analyses A1-A8 and B1-B3; C provenance/export",
+  "part_b_started": true,
+  "initial_measurement": "post-amendment extraction smoke check includes embedded-font feasibility",
+  "first_measurement_utc": "2026-12-13T04:30:26.919764+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "split": "thread1",
+  "source_documents_attempted": 226,
+  "primary_slots": 512,
+  "unrestricted_control_slots": 59,
+  "combined_slot_instances": 571,
+  "max_documents": 400,
+  "max_instances": 1200,
+  "stop_reason": "archive_pdf_exhausted",
+  "archive_pdf_members": 226,
+  "archive_sha256": "08b811a3c274e8b236fbed7ed8fbe26464ae29666837bc9f0ee7880831769d56",
+  "primary_type_counts": {
+    "T3": 395,
+    "T2": 58,
+    "T1": 59
+  },
+  "natural_weights": {
+    "T1": 0.115234375,
+    "T2": 0.11328125,
+    "T3": 0.771484375
+  },
+  "exclusions": {
+    "rotated_page": 465
+  },
+  "budget_aud": 0,
+  "execution": "local_mac",
+  "prereg_sha256": "ba661964ac502e1566a9b1480046026fd203afc38fcef62f409c41f9310809a6"
+}

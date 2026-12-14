@@ -1,0 +1,2487 @@
+[
+  {
+    "file": "HASH_READY.md",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "README.md",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "SHA256SUMS",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "analyze.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/014c8cfb631d3891bab8b73ac67ef97cf4c245e8b91682fac17176fc3ef043c3.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/01627d3b107000738fe13841159084ddcec21ccb051ab54e41fabb3ff1d28b04.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/01ada0f1d2f57abf67b0e47ef033d1a5b096a0dbf7358bb413d48e64d1d53b48.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/02276459c2538e26fce9ca01498bf1b288cfa258e5cd1f183850bd8e18a0b05a.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/0234a8b67b7d86ef39a87c75d4d0f85320392e17e60cacbec9103d6a75426767.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/025f979e2f3c17c3a2178b9abf0415a927ba6bc9b0464f627185d5224fde141a.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/033120413933122abca80ce2e71e461a4209ea9ad5c3fba96f5dc068811a168f.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/0363e8b184cc881e920803bcf4a548c1598c0e0143b593ab1f2c71f9d798e1ca.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/03b56610f27bce136b8b5924f1faf23c1066f01771b1a92f21f04600ee49a75d.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/04c5d15ad4f348621eddd1806afc8881428773621aa12565b806517921ee485e.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/04e2ade8a196ac3a787dc91ba1ce01af128d31161dc27db30df33e280a396939.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/062ef71e800d3a39c1d189441070256483cd55a68020792e6bacb3a834a47d1a.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/06c7e74422e2e1ecb9e1a270c41a6a3f6255cf6c520a1ead9dd6246300ce5cc3.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/07b736c377b6d5781b27916c1448829b88f70fd0b444c2d3fe5afca3769e0c62.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/086152b25b34b19cc0ac19d3cb11bc46190b4e65f3ab9d99c7f72d0b35d3acff.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/089fb260290160d4678124727bf9ccc0497e9472280d6a6d68743cd92ff935b2.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/08c021936bf9eafd098747c8ac63f49f6c5a7eab22723a8d0cfd4b8024fd2742.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/095a9b4b3d0e5bc0b66176d72be4637b27a0ffcfd87ec8487ac04eedf0179af9.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/09add3bdf9e7b8b28651de3a863e614bd4e23835b5f080104576a49c8cd45506.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/0aba0c4c8479b78655f8e512d00fd59a121a6fe3116c8296ab7a6aad5754a683.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/0c60479842b96558e9d4fd47df1a897073dd5180f0d0827279c99b39d519e4de.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/0c91458b2e8c775ac1774d32c57e9a71b413dc25343316dce12c586090b04413.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/0d8828a22f318c2f325fea29e6557d499293f2a46f0e7df56b67e61341363ac8.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/0dcf812e09514313609387b42e7df5516da482707ec20316aadc12b748d333e3.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/0df6d9274ef2612e6f3a0d291906f554ed8f2b4f7f36deedbdec8fbaa570bf0c.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/0eec5632c9933455adb7e0ae180a885969cc4c0ae5262d72c72b08690447a7a2.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/0f532745448ebc4343923ae32323f37c2d85c974333000241016e272f9451d17.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/10033ccefd7dc5f38edae8cb9b1ea2a7de800cbf0f2f4296e7255c786f9d2f3f.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/1028af6ec836dc21b5f3ebe969a707b14597cdb22b427c330811135881348012.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/102e95828634b9e24f1aaf97345e375133f3f0694e970eb6bd040badb52f5ee6.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/107f45c514fec8518adbd27e2b6ebd66dd8ba77f5a99554c81acbc9b19ea4ac9.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/10c073c1234819c942e5743b7d76c390a14ad74aecf69de805acef3e3f36d76c.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/118e7457d8966250da5a3618f6ad3e7efae50e810b4a23bde07e1f034b4e335c.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/12a7fae61d5b85cb7bb4080da25617368bdd61f573ec9059ecf4d0b2fbd4137f.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/12a864aca703a35126121453850536f3c576f9344a99dce1ecea0bdd276f52a1.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/13a39e28ed6f79af8e4ddc1c3511433ce0e5d4e23d250be278aacd65d52e34a1.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/16718de294329cf02ba98cc0abb5be38e84530bc4e161be3012a356b6d8b039c.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/1740fc16962d401d1a78a6a0f9281507823f3d11babb4d04278d201c131d077b.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/174936d94c45ec74a02bdae945722b2799487697bfa5dc394059df1637031549.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/17fde9f306abd886149f66f9f38a43b6d5805fd23a54c7e17549bb864e3aef5f.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/184c32b19692c53cff9eeda9df19e428d893526d8bba91e088db030aaea72b4b.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/1a1ccb8faa9d4d6bba7ee0e7b9a52d26c3439c644a545f21463a1a969e146dd5.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/1a495bc0cfcf46c01f3f32418648579c36cc0890cfbe513c67c93294ad43d606.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/1b44c911cf79f0c6bdf94d210b4030078e3bcd63649dc717f4094360e31d9c0e.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/1b73048bb0bdc858ea171119396a1f6cf6ad6bf6406e24aef2e6e4b3d047ab29.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/1bc8b9604cfeac65793ddc2a84d5c58451afb49d6c198a50e9ac71817f380ccb.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/1c1c733a6390d1a2d99b93c84b866d0163da98d912c30e468afc112d430da6cd.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/1cf82b9724c799c3377188541385f50b615e2f7fdae5652826d4caff103d28da.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/1e0e321a1fa7197de137864a4c55441fdbf30cb0901ddf34b509e6a674a08056.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/1e6019700b69cceb10b98e39d746baaa626fa75d5418f1e3022c556c993855e3.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/1e62afd8e6cae514f51c302a7fd4700c3696c8388e133a350c85764d0db811c1.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/1e9a79a71c2af62b08698c77f0bf4668907b091267695b3d12b262307759f41c.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/1f3010617b3d1c9c0d71a4e9916bd6903602cfdfec45392bdfacd7d403c06f3c.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/1f93433b5ec03af55802f541b13355000c08608e51a4235f1ab9e2b94e7b965d.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/1fe8d70cbf9916920d3b24298745a9ecf0370b15c082efc45abf17f4f9af7e5a.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/20133f02416c335d1aca8b2fc715a293d22e1ecd3be44e2f24c9f229be512066.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/207b0812a3c0f12324213d858f68f0eb6b2b93c751e8b24c63b3c55beee49a4d.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/216cea842700b5504e8565aec3a4004bebfdd3f2b7c064c838e5a8dc8e00e13c.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/21b76e97ebe743e87d641b75e79cee8dd47a3a84ff26e8157d7f0d72638b4524.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/23c9f80df964fd33b8a750fe136ed6551390da539873127a44d2ccc93b0d357d.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/23ebb7ee7e6207afbcc2245cfa3111df7a281fb307937e4a29b528e419363d62.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/242a5aa7bbe1d1c27dc5fdeca26267b27c309aa2b2ba320e9babd5208383faa5.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/2479c7ea8d12bcd92723f662a471d9ef94c4bc59f2520ec005d30324e9eaaabf.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/24934f0508e4030bdf59785a68836a35259b130afa2f118d220e539b4393a79e.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/270413610306e05f18998ba7c45f6a455ad564a25caae6fd458f697073793db4.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/274cd06f17968767d94cf7f2ff43fc0b5e358bd5458de0e9990a29970f63d060.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/286b9cd8b09dc773f01cbd8bcb888e2f78090192b15670f4b3f64a3ec0b1ce45.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/29670e3385918ab4a8955f65a40bfc6e36e77bbbbe902576b24214eb6c4a9433.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/2a9d2c48769e06d4317bc8afe20ce3a8c887b1f894c506aa96582642d363b708.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/2b2c37bfb2a177aa47fdded38d1cf5337e3d8b4efdaad73aa0b8fe5c37d99d8d.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/2c4a41493cec78d4280fd831b77d83d9fe7b700605b0e96d32f5e28cc4772dc1.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/2f4ae48c8a54283cb2b232328d7d0814122c5c26c1ede7cef7a9c4fb769b53a6.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/3086a32dd8c5cc8b144942b8c12b1903e39fb1002fe0833df9ccb6ca1c1be801.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/30dbce3f19d9ad5fc4bdbff3d3dcd2f432992b71172930ffa4048893746602fe.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/314f5206e986c45bd11756c65b577e43b87531c091d579a391a8819c6d183842.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/32343f2ce8bef63553235a8420c3bc3c0126c831378afc200375149b6b2e2b27.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/324c9661a743819c615121cf5302e9b850e1fe62c1eec4b54268912c559d7320.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/3270e4da413b632ae1461db768312e624072a274193ded7df5eb1d806722817f.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/32e38177180c3a6b3897a117102a5916f8cc6c632f08d63c37a142f634a27c62.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/340798406748f88a5386b713b13572dca64842a23d9a442bd49109b7d67c6258.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/344b5ac76a2b3d359271afa52e0b96f8fcc5301c25cd11a45ca8660f3dd96683.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/3471d01f8e007f0598c77c28bad1eacf799a494bec548e242abd5bb8727f61de.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/357d607cb8fde4189929993bdb9c895d1778dccc3492be2e2943d8646c3fae22.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/361c8509efa56413359991eb3622317cbf8dc660e8522583df0d0e9106c4b1ad.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/36cc350a61c6e8ced6743c11982a3b67e5e76f069c2366aa7ea877f6995a4f00.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/36ea7d41cd5fa4f2ad8039ba44ef561b1be714d16bb105309e39658ae0dc98f2.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/3924c619fc6317811b38e889f7283b7fafdf472cdcb7370b79a091c700505980.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/394e2b12d99b6f0060057ee80597292b334be4e4f661f3d7083335e8c7da128f.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/3993d1e99512c07c409d57beb70713abb46fb60f6de548643b8075a6a2776100.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/3bf6960659785950ffcbf3a2e2e77e1d9ce95e4735accc97a9191b9091f720e8.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/3c312f26c27918248584870f066fbae0a41791bb96c2d20800ebfcd7d45dfa7c.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/3c642f5496218f2d86c93edfbc3fdd0a1d4c80fcfa628d51f3a50c8d0b475a56.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/3cd179f4d035e1c9355dd0e28959ebd567cf6e40a26c0edec8e73a853f5db91e.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/3d0678078fb416ddb4e362236b53d4834e06e5c9fb2d55550c9a3d52ce12f9f0.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/3d65108c544fc364f2b1e3a347059ed94b7bf5cd79d62f92477dc3d53aa50080.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/3dabbe97e3c36b8b346c77dfeeee0524924458137cdf822674682cd667a45b67.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/3efded011817fc2d0877dc2aec47bfff21ba2b54bc7d6073ecbb84f3a37bc801.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/3f0286f23479602b0e7b155dcd518d8421826d483a9f6b58105f731520407b7c.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/3fbcd13e768a75b9a48a9d3176e8ff5a751f9d3a1d96e488d488f1e6218c2a7c.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/418dd45d3123f0b36ced2e0d1a792b09b4566e6ab9e2194f2d9552abc9b6512e.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/4267dae2b7deced313267c99bac6e65413dbc1e7b1e93ef22815505a639ae36e.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/4285be431532d88cd6d1d8f593e78c2419539abaa54889aacc337e0df37c7881.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/43f5d15eada31777b329f2079e1ebaecd7173a1b869d2e845c1cb27af4a35b28.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/447aba66316ea416f7f1a45d4c7768c466dce39781687c6205713ef4fbb4dd6d.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/44b3bd3210c4e02b0c74e40aaf059f369da28b4abf61ce90137d18ba0ae58265.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/45a161922b550f413116127af8071b3121d5c697526d8fb85b3f2ab43c1e1fdc.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/46eca45e7df10e9612a5695e083c9287db14edca1cb8061e26f77b6ad802702c.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/48aa4d34fa4eed5f84f400f3804dd8b6db56bf2eaccccc0b437fda3f9014844e.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/48ed96a0ffe0bcba101a0de4da87aec3ab80c77cecc053e7774378c263857eff.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/490585fe29267a41421be712125c343f2c0b78fd2340080787e8ee6c83d1b766.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/4a1374b944ad9a0ee1548b9f78769eea39c95eb4e53f57ac2fcc969ebcfb8725.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/4a51e4e8be7b0f331c354c8a595f3e2fcc661829e86d868d917917ad90da1d53.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/4af76fdf3305ac68190ff5df8b1229d84d8a179bb5afa8c0e7eb5d900171ea26.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/4be6a83ae644e6c9035e231c9b1a5b19b1c7ee8289da77f93a8058c0bd186de9.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/4c5e093a6b618ed23b001e06311471c93e7c17dd54d6ade748514665a4234cfc.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/4d14f388752647f3d145616744091a5057ff3b326a2e520052954d93a2db8fef.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/4d1ce8b1c17e1161734625f832d994956b2d255d85a8ee74ef7342061933b0c1.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/4ddb18c591e66d3f9cdcd5368a26f3b0916493ff2d8edae8beccc7b59c83bc6a.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/4fe82c3fcf648a96b394abf5b4dc09da86cc103aa400237034ee5a98b3a9aa68.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/50009fded9328946ef27e7e69473f1f97d2e777970b8170bea0c4820b3b7e017.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/5004aecd6daa1490cb43ae56ba15622b15c7574a042164136373155fd53963f1.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/53e3c03605d2a69d215f5d29c40a6bab12712ad696bda98274c30fafb3cf4642.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/546385334c96b9a11d12ed04baa83e8e2786c0e355c883406bc2194de530a27d.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/55c42b8dca429ff1e3eeee7f23e27c26d3a600a8a4cfd44ffdcaa54521da2666.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/560e8f152e23656c7fa4536f7f15c37e920491a0a783b1b54796f042a65f467c.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/57018a39c6337ae46c5575e3ad57053b3ccb5eef055e4a9954569a0fb51c7de7.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/57d532b85152c86df09717cc3680f47c7f4800116357e83012ba57665f07b388.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/58820b5fe3f8ab2275fc92c4ffd6c7bc50be0fc39e0d6d32536d21c0320d7555.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/5a23f7e9abbea5cb6eba36d0ace4fb41d63cde56c141b6d78ede5ae50fac84a1.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/5a4eeab94aade94de95f99b0c45e2a4e5560502e285c1162db6c4b3023e6f5ac.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/5a553d69429e6893683f848d3f09ba64844e47710fde61c1e605a936d5ca3116.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/5badc81286df9e8f0cdfc327cbc3328ae908a725dfd230ad91cdca4aa92f6250.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/5ce28e803c622fbb9ad505acaebbc477c6fe2e6cac5f9c4d0cb5e2cf3a74e30d.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/5d418f65f7dbd9fea53236325c2304b5039eb2edc03c240af6451e1cb6514146.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/5e1e793bcac3c8f28da68e57ec7577b8820378db8f20cf71e6bc7c6e4851ffd7.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/5f0eb9219e38bd4e52c2e398855d55c4cde061f6964d7aec3f5c217d0b4cd625.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/600c7e8f14b87dc664de99da7868065ec82d93b3846e5a0c0fec5d8b0f8479c5.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/6026e24bfff024b677c039a69953d790061f01fca3f6297607d27a8c41e292e2.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/61a3b6032c5374d5a326670797a0747fe153af653e8af488e1327fee768accf6.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/621f2e0fe3b1da6a6780b2f843b28c6cafa2850cfb9147eec9b34a39c8a162a5.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/62d7f4fbbcd51e5107b658ed749020b6e78eb5c823e9e41b87596c6f5e5ea37b.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/642dd8750c8359b37df8f47494b5ecd9b23a1b0cdf5ded987925444453d30ca5.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/65f7870d9c1065019b7d590ec2abda4ac387baa5d46f5e3c4c5e917ed97c2c14.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/660a0627dc0c3f8ce1ee8b6295944cf6bcbdd3a102ae32a433330b830f1481bd.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/66101af2a07e1c4caf4ccb48b1c2cdab7dc5536166d5338bf43d37f9d85fbf04.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/6666c4896048727515002c335234cc8aa4b70e6c6c5993461957d21bd0097938.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/67844e54c696f3703d55390dce35daa228b2656321561a16c11ed3a06c218731.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/68877a03c1f2d7991f1839c15cc6cbb0bc2eb27aa7cdc5c2cd558e88356f811d.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/68a02a7ad8ab8e20008c538dfae209bef5ef20234301c4fb757e4ccf6e867d51.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/68f641bd113852f3d77138f2815875cc6da12f41501dda502be2bb7cb8490ab7.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/6b314d4f2e27a7d8838da107e99a6474fe90128032785b37cbce71140cd4d23c.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/6c0c114a722658c623751d52bd1c406c3a4255d6adf6fee6c856defac36bf823.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/6c37fd8ac4d6036a4df9d1ab8e12c146ac3134c9d1ad31cf92b1ecf2d73a3a29.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/6c92d4bd93797c54cfb5c6db4af57cc044a75553f470ed687baf0869d2b1d11d.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/6c9d67e0c15123f3978a4374e50e5b92ecf911b93ce9059bc6b53e8f8a84030d.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/6ce8bdfedf8d1bcce81baafa85a1e58b7be04d6f3ab61137de9a8504e148bc4d.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/6d5574c5933d079f37e5ec9a26546c45cbbcff5b4d889e911492034bfa7e2efc.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/6dc07cd9aa80b61e2dbfa475dc55d9f17f3622e99f14c9062849517dae8bcd42.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/6e018edfe6806415d4ab927ae10d6d3fcc892092b2de6cfefadd0a1f88cb006f.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/6eed5d20b3a61f95c296d5beabeee09c239a3abaa697f7850893cd64dd337f6c.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/6ef3ddb62a8befc395ed09930d0d14325a2337ccef36e9ccbfc9021dc5f4f6c5.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/6f40a21b41e9929c29447e5e127e6a86bab00317e550250d3624c763c68f13a0.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/6f5d26705662db5f5fc91cd2e5f5ecec11bc7acc83dfc643d55318206d104cc8.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/7089b68a0210c4ec7a84df5c3c96980b669d20b4c633c90df58517e6bcbe4fa5.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/72a0cd4cf7fda250241e52c258e9466244416a1ff17b9b67cf7c592801fee821.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/72e0558b58ccadc6f98b9c5997b796226e563c4ac0e695c7d1a4e9bbccf7236f.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/733eb75c6ae86e044d659c2e2a70508022ca09e405107bbbb6722af60cab347a.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/73520b8ebfa98e435805d5cf0c946393be01bf265b9ed8ef5e913eb3905c9291.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/743a9c094d56bccea5e71048edd2ab148b697a5216d682f7421d62cb68f94ac9.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/7518d45261c86e3a5d2be13588032aca26fc99988e633ef2c95cc10ddb3c6997.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/759f384b32bc5dda1de3a5a2a93ef0a3edafdacb186593d98f4ac5f6d8f83d1d.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/75b761df04b2cbffd1fe9b58f52b1e2772dc6947dbd4b9906d9847867eae0a4a.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/7622004ea6181b11f6f70d916ef6840b266074f49f84a379aef20e0ae8ef6215.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/771b0bc6afd0656480f598cd157a72152d7c08d8d619ab5ffe2a60d2c752f8fd.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/7884867596cb9eb422b1c56ce9b885d38628edf0c134165928d448a2deaa8a55.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/78f9564a6e3c3e98edff61e226d9af064eb31e75865e0e2a787be6dd95bc5436.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/790fd5903cf36f32a5930239c61f5ab1c2dc1af6ad19347e48f7efd4039aed6a.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/797be8876fd624a77861fb82ef9e484cd1605132eab72418948e49b6a371c9d9.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/7a591bf2098c177f27cad7b97117e41765005760be1bea2baaa4d3983687f997.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/7c9d4f78a4dc0cf2cc5943e4d673d2dc03ce9690173f892d23bb6d242c00b57f.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/7cb180c183bdad864cc7440a77d9bb19ceb2c44e3d6e70b674ee000aa99b3b74.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/7cf86c7959b0ac572de331ef20d4acf4e19848903bba78346615a80c1587575d.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/7dd632de19f402a8887e9313675fd0da2b284c3fe6b2abd83b9e4d622ff86424.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/7de84b7d25a0919572bf15a1091820b209512d699403865cfcafb1171a914e93.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/7dfed31e08c8bc66a8ecb75b401dcaadc61e7f1e088c986507e0274964e38c70.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/7e855a5520836a12664c5b70a5c76721b18fac8ad4316cc3ee4a9fdeb26fab6b.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/7f823f1f986f1bccc0855fc40009c1aebe9c21a5a162286861fdc8fc76f47f07.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/805c7e18c13516fc1ecf0f540966338b95b2e259cfb6787179834718c550fc9f.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/80bc01d1bbbb47b81052bdee0894f83f7a11454db7b3326264da2b9caffee01c.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/838a6f5c9f10d687c4c020b11b42a072483842ad9571a2e67da7f07e390110b1.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/83b0551530129f8438827eac6b3105a3df4943223d778611acfc493fb39cb276.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/84285aa1837e5fa67fe2c7c2d199c41349273f640f1811cae121d5d6f48f710c.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/84b6aec8d33545928b5d8aa475a87f6e64538cdad0c35bab4368d701472e790d.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/84cf68e1d237009ca79b96744a2e677b79ed2335273cc73caa44c8d1792c7004.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/8563e51c3f87ff3c1ba37d2cead1fa1368d4014179382672fe66849dcdaaa25d.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/8570d5b1e241c658a50ffe78480021c6521a22b178cbabe2dd71f8fbd3a804e1.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/85b78f0e1f0ff33ce66ce04b4d8cb4f21b01ab32b629f7f9659dac1bd9a1b2a4.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/85f4e91faeb46915e262756a3bea75f2a0c30422c4a0ea52a082d40dc5231f40.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/8731ae08e81fbb21c03586e4e4914dcf68f22dae4d1d108aa67c78a71b221169.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/8814f1f2e342d0e1a7dbb65aa8782c52ad7c1b61979620a56bcb93a240314552.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/88395adf8329aac1f72f009b55b7af21e6c51f6e57f58ccd9ed4f73ecbfe50c8.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/8a01f1694017e58a5de594adc6d4181b9f7944db5c3e92a2cae5377ccca36d2e.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/8a021880b4a61e6df67c6c28a2ebfaa19a4034cf85309ab233c27690c3680982.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/8a03cf14ae6c5b34c0dd2ac07a20eb7435cd25a8047761dded9051696ca92f27.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/8a940219c66d0302f85fbef4b6889e53bcef149f0da432b2b0a0e59f453ef9a1.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/8ad0179b1823c46d563d3e8d54e52d5f9c4f965848878fcb6f660107fcfec35d.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/8ae1c7c868cdeb8c01dc0811edb06cf8c1f63904a4a70f4076bb7ec093648bd5.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/8b06107d535c76ccf625458bd86aada73c68c9f2bcbd5dd69e7e79465cea6581.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/8de412edcd31d152e49c747563671e8e2a424c58f1b51e82d7e7eadd080b7931.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/8e3692732b49eef0f6f8326e93224b1792f3bb070b16076ec32afecc9cb13178.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/8f480d9eadf5c968b5c2ad427c1e405e880f66a3e33a73ad54553c730a318c1a.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/8f8918586084d20e7cd3c6fee3346b96add5b9b2fe6fc9d60c720d849f8a473f.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/904279000839ad8ba33e89c7fde0b24224d1d506e548072345a5e663fe91457c.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/90aa57a2dbbf5505e7a62699eda52bcc4f25d10d994ef9c428096d1bf675bf67.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/90b7a489b5cb267038b221f6db64a251fb7cfa6a6d091e0806659b090dc3a7cf.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/913e6f6c94ad61d8bb1477b918f5e11bff7d720f52d5e53856b3c1d7ecbc7ce9.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/929ee0755f7b722e2eca711b1677c15a1711955739807e050655248aa1d55f1b.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/930de82009d8c805eb98c2722ebce4bc2fb4554e2dc0ca4a0b154714faaf5bfa.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/9349d13651bef24fe80aa50baddf396a05ee319946515879b5988cb1d8e7736b.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/938bd31fe72c4a30bb593e08397d238fc9d13f1db3278b80e327258c7d7bac58.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/945d7a5eaacda337cf2d3cc513ee5d59efff84b7549f7e7a39b413d37d018cd2.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/96061ef083023e73d8607bc576c57b89bd363da2e32d8db2f187da6b7142364a.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/96a0f3395bf5b6bf0d99038828adfc0b985359de5a0a3a531750ad6dbb1f8a23.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/989ff2218694204f4f14cf464158a9b3ab56403a5319cca856eddcaae0c167bf.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/9925b7017521e43084e158904a2fc6088d1b098a5f3645dad3362f2c7469bef0.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/99901a656c2cc9b022b151d8a9dec630c49b9209a52d7bfdfee6cfe8c78ddb44.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/99c5e4d7e8310224b770d3e1e3d8bc8bf8e6447079eb28c81ba6bf24c2fdfac6.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/9ad0fb8e006ca7074c3662300900b6237a7c16cbd2fbddb5f895404bfa02863a.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/9adad83abc00d98fa54c7a910c9f15eb4629b7605517b9c451bd9bb6d8f9538b.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/9ce5eeefe4d56ba9b12139cddae117b1e457f42c7a00e6c8862453936891cb76.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/9d105e5e4323915fa732f5dfe84679129124c111bfbfeccad9850feada0bfc7f.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/9d1297aaf521f3e5d48e49e7c1ac6a772fb6c2e41ff93d48387443af30a3ab0d.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/9d80f97251a96322decdb181d718314b5490d8625311770526988546525ccf04.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/9d912135f73b4a2781d34a4e6627ee47b52d3c6775399e87f0e75c5da08d0cb6.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/9de3a7b5271b62ae60eaf6cf56eb1a506f96538585cc0955b0a92d55f57ef64a.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/9e0bb4db576603ab04f41fe4fc523dc505640574c036dcaa89da264a1bd75d3f.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/9e1fcd22ec6183429ddec9c37dbca3c6252fe38e8868a94dff97c41ea1a1e761.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/9e539306fd8a2e746d8caa65ed0b83206180c9fbfec94e5e8cf93082ae377838.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/9f42d3e811a2b6aa8377922bfbcd606d30fe484e374f37a87b5b911ebffc8c1b.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/9fa5c6cc421c1bd792f3935bc3dee5d41057363789c81419d825fdfcdb6246ac.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/a003471ea6a505eb54881ec414d981fe6cb59bef2e8e7a1b51a48674772e8d50.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/a03f77a33e81c44d48abef2a43a546610a0430e330f6af769cd78010e6ac1827.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/a07f95a30d019a5c8e5c35b8c2600ec2a016c7c1d5fe00a81880b62e062d1b13.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/a20c51bcc3d5a40411c6ff143c0ee5e6b73e19dbbdd8d78e3363071273ba56f8.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/a22ef0092d6fab7a309916777b39f1629d7cbb627e0c309983e5da229de764ed.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/a2f81d7dd59e679ff0afbd2c8dd0d16d8c0ebf0eb6b127ee4e20b6ccfcf33224.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/a3ba8aea55118270303ff5ffe761c3316f3e695d571e5d84c6209019a5a5602a.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/a724ab26a285cbb45e0e72d4650d892640f40ca41c2878b7bea887dc1cf61141.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/a942fb0f6c66cff17ae36348a78e0a391324d91f595d20c7e7a54b996a4787cb.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/aa181ce389ed7d13472f56d7bd0f97e167e8d590ede6f04855145e62550a5a60.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/aa20880d6b2720b784bbf5a96b4b70f0e70d290abd4471222c474d686ddc3f7e.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/aa390ebc412ae21bf15af61bf30ceaabdf14f00299937ababa469f93943dc4fd.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/aac45ded49b5bef4ffa0350262a8e1bb86fe31264c7569471f0c3b2e920f5276.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ab0a46078d90ac24a6519f5061e31f2cff385e06a201f9ca45003eb94bce84f3.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/abb4438c2103a0f9fa87f631e0771146d9e782c71e5ad9ff22d8f776ad3d484e.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/abd9738a6e47d3c0a7cf062ed334fc36691ef8f62f46ded012f88d33c5f35c28.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ac33db4c3a20bad7328160e33b6a52695d92e34a33e9c420b795ee9b1050634c.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ac84f68a1b7d7db5db06648bc11a35bf4933b05450091e702da706b5abdcefe6.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/acca015df4fee123016136b2f71b09b7dc43c09af19bbad9bd53b03c78e1f6c3.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ad42ec65adab18337c4629690b854348f665eb74d9a2b56de6a1829889fac09b.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/adcb48b491fda1bdf96bcae0b1330c5db9e46891e9863a29c35ed2b0a1e214e1.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/adedf28c5e84da1167f49d6da804b3f7004125284c140329da77e0f7f53dd385.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ae926fbed094b5b3ddc48d43c00cefa89ec1fe53646d53a71fb79af8b3b50dfd.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/af079011ffdd2c5d8c7b225e1b543f5040e88438f2edc8fa3793ce3039011269.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/af99227f6c550494622db3ec428802f053e6cf33a9d80c69dfe9b51dc3ded46f.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/af9bd2581ae4ff9b987c34b115f0e248628d3f4d4fe16f4aa944700e781f8e57.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/afe368aea2ba7881a993ffb8ef6760b61ec2ec669259dd4a4637faef58e19b5e.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/aff5171b5a9ce06f868ae36be194a23699603318d273b40ce5a32eef9212735c.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/b039c1329928337c5447b83677377d3d2d7c9e65913d25812d7ddd9a0436dc81.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/b041998d7c270c775b2cbfd12d1070346ea3066181734b8f4c0395c77e4afae2.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/b110628a1484473f0b230fa4ee7a4a35619aeacda652961fad4e6facb8813078.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/b1d8e57ed535536227ac560583765dcd401660b089fe9123ce7ea358a220cbc4.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/b26629abc19cf623f1e9b0199305973d5d448e3ec86d5fda064b84d526c45b83.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/b27a2ccebb3d4c5f779db79abf550a70033bac20ed02c8c5a2ce06b6b3c67529.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/b291a00ca69d5c65d34385bb11e9334b27f5c91333f4fd6408d38bccd381df5d.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/b2e5d052497d3af4e2f943172f9664c6151c447a897db5a4d19dfe0feef99d86.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/b4820dd3663c97df990dfcfe5278e160407320cf5fb099fc485cf2c83d1e0f40.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/b509c7fdd2a0197487ce63641e5322ab68e1265ca87ce3d234b62452bed9d9bf.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/b58d78425ed5026652cb3508ac5f6402cc94a28a9c5dae5a1b4ff0fa08f19666.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/b5b4f084d1a1b17532d6508d2342ce683bb68624f6c18f999c4160415064d793.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/b616dcfd3714715bc086f6a858e612331df61ce5c268d5b3654dbb4b7644ba94.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/b6285e0fb703c3936a363f164e0d4002f465a3b0ce9e026d9ab9950e64b4bcf1.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ba2360012ef3dca833168eab17cea87dac21120e051533755b9491e2c637bf8f.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ba5180bd099f5ae191f854990fc32e2792a1a0e9a393c0f39b9dd735597ff189.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/bc7d2ba9384ead8f3e0ff36fd8211fd1fd07e1da83473d21c04a640b33e3d3f1.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/be62f550cf550aa8ee8959fed0b403ba24aea01527f56a0deb5e0d4b8bf7f976.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/be7dc21de05041269d435395aacc53e81e4784b8d13377a9f31413394de14089.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/be90468a3e9081af10aabb3da4570e4a95a6772fff561147fdba7ccf37b7368d.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/bea23ab31cd9e62362553a779acf9b660a7150a24c88b7ea2cf59d996ff6d43c.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/bf64e44830d1f1b556dae2d6e360a589fb13d4ecfd994e7ed6049df3b7cae4fc.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/c03382011708183816268dd75fcfc5a72489a3b687503cd58cfcac2bedbdca34.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/c1cc889d1dec445149b124203cf18199c22d23529c5f628f4979229c36340edf.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/c20ac3f374d351c970aaff964766244347593b26f71359c1954398bbc37ef6c1.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/c24c8b3d6191dfb08e8587f214b74b18e2adcc00d45091452149334b2e919980.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/c43967ef21681bf94906062230627d4db17eb7684ec4d35451ff5307fa723033.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/c47aa3344a14f9c80c701142f305f1390674da87fe81038040ea404f3c6146bc.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/c5dde96f855be77daaefc20e62dddac87c5e73c9c3ba89f15916638febc6fb90.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/c6886d18726503c6ccd797f0db00fcf0da192fef38dac51197d79568feb8e37a.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/c75daac605ffdd2d22ec1aa7a5c91fa68faaba46d9599fa7eaace527854c8a33.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/c840358797304dd2e4ee24c90d043179775fe7278f593da3f155e67698c7d7c7.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/c9b4884cc0f903805ccc009df1e593a79e3ce9829f856788acda1278a3b627d8.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/cb8a6195e5f8fa1922cb5f75a37c9d08b05fe3d2d97bda4ce8611be319f05c72.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/cb9f40b1cda1367080aac9fb8410d4c5e8f01b5ad0c200eb8d1d68e35eb3b11a.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/cbc98866c5dd29ded7d676f185d57f82d979d7974be161ac20b9c200db164ec5.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/cbf0b4357a99bd799a0f294a2da2bbf730e4cd1ccfcb5671a55899074243627f.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/cc84abd67cd20a5cc91494b02ee8426935d938eb45d36dfbc4b82b4ead93cbb7.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/cd4bbfc6a23d9216d87b63a2f06b5e581d5a69b042babc21efad2353d58485eb.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ce30f1ad5518ad2ae46974841dd125f6f7263c1758455bbb967b48c815386a56.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ce3a877143be3f510656a30264b808387cb2f7659487081c62775ed9dd0c512f.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/cec23144c9fcb950e72cd419030286f641397ece26f3f5cb9e37efbf1b4ee696.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/d14ac93acbc316a756689d59390dd797e6bcc51a23a805bf02a368418def856c.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/d18aeff3d360441df4fb73ed51bd7d126625625696402540b56cdf64874588b9.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/d286e362757c5b36e4e009549f74dfd57e125c7fd51017c4d836aec17642c68a.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/d408a011a7361c0aeec8d9f37eaabbe51e33c40b07ccf17f1f4e309146f2d579.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/d4bb3796001d9648b4aa22a0922a4136edb56394e95d6f7645af9d635238412e.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/d4cf631a845d025a484bf28d4b449355cf435997b6f850e4a5c5aece21eb2f1d.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/d650c3d57d43a9b60bce037bd66f32620d4872bc91172fcd5e5c15fc0f74fab7.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/d6be8db47cd645469ac2975fd9e75df5b0740af28a0ab134b3f3950be3288bb6.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/d78f0ab528d12942eb877a2a5bf7ba761ade87686a5f56a29f0772147231ef39.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/d799be1c6c9b2b8b6368edaa0f9c184935b17a8c5f303e2374494ae48552acc9.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/d87132650be681e7478aa86dc21a0e21541df3be6be1b07f48a60992bb2ad818.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/d8b490d8d2c7c48e23e84c5dbde0e089d5fd9f20109f271aae32846630743f5f.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/d8ed173c4afcf0231140cfe76849b7a171960cf672ce00cd56f63995cca5e378.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/da7d3f67eb71c9c48df4d64ef476b6fa386927f3eeb6546d696b5e2add88b426.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/da8bc912a673a837e0e18cf23cbd83257e6cc42fe8f2ab5c018ae4d4ad3d1c7c.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/dab8957113af4c1fd0e83535ef372bb2de54c0b94a53c12e3632519b6dbfbe05.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/db2e4c52d2221873d2cec340637a3eaeb118b75dc214acd3d93f5749934e30e1.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/db4c1ce37e67804818279fd327671263b970809ba995019b7a37d0e8b1f671f3.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/dbdcbb07a21cff4632c62ea641c3307f5fef0201bdc1ee3859fcd207c886b678.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/dc6f8f011bd973dc7b870f457b57069d4716f95c0993ffa6687737688dd66013.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/de27ba3deaddb551b90e4577f6a6f75cfd71b4d322e7579b2389ebd0b6d10c60.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/dea5c7c926035711626a367434dfd865011851e9550873051b89ce18bbcb6524.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/df90a68c710c28cc00dc2be2e7da367cd92ece9807233045acab5735712d1712.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e0b3fc07951343b40ca762c7c1cd8ed9a9ed091ddc2263cae103df8a2b9cdab6.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e0e4f8957c86389f9285f62d8dd576fc0e1eb31411e5118276e74f416d9240d3.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e18ef45674ae3abd85ed5bc91d4cb21aaa0b517f6a5b348c84de825abda99fe8.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e1e6afaabc0095d2fe2eb20def1218e3abd76264395ab1b810b34fcd6b798f30.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e274a019d49ee7cc7934602f6e26d586b6c4aa7cca73820c050a26c7b14a82cd.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e2e3c41fef1d1f0743b1e9bc0bbf638af0b4e5daf8850180a3d50a16201dab65.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e2ecab102e4ce19a254905535fc7093e27c3761931478f16480b077fc8edf943.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e417de7c227431997a75967d60e4140f2b802466f04ac1081de188cdfef9c665.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e4fac28a6c593208541dbb28fc60b0ddf9d28965abd62fc94c60bb5f81153d07.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e54fb978c1536da3b7cea9e3135865416a27920724338ca01d6860262a4e9651.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e65029835c680fc8f0f6d32576f82509aa9b94aad9026e1d91addb490aacb6d4.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e70ad16ec784cc402197f2ce41dc129c4a716127f8d9ab62afb5329ddacb088c.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e795064529e993f38d023ab8c9a41464d4837c4c25b809a640df0de45167db92.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e83d088f6e81c29a5e17a1fe09b138f45b29c139502d595a8037dba7e2d75c27.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e8e9ad3717d1dae9b56739950ec09122c1417ed185eee2642a5e8085caaefde4.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e984c374a351e8ff8093fdf8a2fee5897017ad5a03732b21c86ee78f71ae6074.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/e9b68e70f199c4be1f31a0752ef3f77f6d23dd65ff8494c9bb2b341bfb6c1d01.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ea154f4ba08ec0701573e049c5634a7ec190095aa186dd9a044dd56725c3ac4f.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ea657130f90b87a9f3f4bbc2e2afdff19e1b36330374ad6f25a978f79de9019c.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ea8d801f0e71ae6c3ceeb6fdc4d3bb052190126fae25895d5f542d72a1434c99.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/eb9627c80f044928195bcfd9777abd225a8a59acd6187e1db195ec539873302a.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ebdba9a2f9600f312b1dfe7e9b7d96a1be8173a18d698afd89efb01af3be7465.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ecaf14e5aa0f5c44ed412522263398a3776d5b5ae6dfcd0ca5c44e787196895d.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ed00e23ca24d02a8ce05dc270b8cdf89356c67586aa61202171d0dcb4ae86cd1.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ed471993c47f3ab0912241ae764cbc5364bd994246c8aa5afdcc4de859c7ce53.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ed6be234b91ca72386046ccfcbc5037cc9ba658318784ce570e0ca5b42ae4d5f.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/edc174cc85c93c8097dddb74a449d494900fd441bb945ce63562b1f0423bfdf2.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/eea8bc14f81ca64cbe6dbd1d6fce58823a662a3f4e5a36204828eec253c05fb3.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/ef0216d9faa604d1dde39a4b120b9bee0c7a6262750239cbda4fce24a0b7c50f.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/f0df48bff0671b3534dd572f942966d0155e6a34d77c995c520251c2e6586ccd.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/f122956525c797324888daa7bac11df302d73bf7b823d09a9fdc40e86a320c67.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/f13ce64b217c8f9ef682c909ea2c9b60057b02a09992128b126a02c55ddbb7a6.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/f5671f664dddf4b5deb45aa6bbca15733b70ef6f3eebd7b1e1eeae01a4e9139d.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/f60bb51b49d912dc1d9111ab65217382a4f581620f950bcc045af60966175baf.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/f7230dc9ad8bebf5fd1c3d6afc10ea93066cc6b7e19d4be9368d49c1c0633768.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/f7a761060c24bcc0c196de09b506e61c55c3a64c79e36552adb30eb0fd4dc30d.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/f850852737710a7f706d9b2f4eb110eae57ca6d0ccbfd35f82d0abe27c642145.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/f8d5d49292d38c5ab3499a581a46530d8b296bd341bd43b3db32fa3c4b71ab1c.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/f8d9acb0f42386af9af3414a9d99ed5177b851e8d19a98e6eda3eee8eb0ef3a4.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/f933ed041ecc4b2daf883a218170d3dd7284fc9cd48e47761b4f387010fca8c6.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/fa2c04955e6b39a953e0a407c5c2c9961d2fd4f20f3701448f77dfb5e28a5424.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/fa70a7e8d7b8d04971dc9a6b5b63f8457b4a113bf8607cf7b8fd166e5c8b8175.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/fb7e81a86aea1030a9f546d16bb114e3da594f7d00a9b6542cd57e6c1f67ce13.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/fbaf81a578c1d561fdbe3d304c46b5e5c49281dfd2ac31fb7807611248af192c.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/fceab7211ee2341efa9dd8a73b81abc2e4e6eedb017d9bd98760e90606cab7b2.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/fd106b5101ca05370a7a85d4aab7a52932a2d6963bf4a2784579ee8f240673c8.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cache/fd881c509fc0279534b38839886ec725a7962816865fdab1756fa8f1a711a418.json",
+    "legacy_room_origin": "both modes",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "common_fixed_membership.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "common_fixed_rates.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "compare_metrics.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "compare_metrics_log.txt",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "conclude.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "cost.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "coverage.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_before_resume_log.txt",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_checks.csv",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_end_to_end.csv",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_execution.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_family_rates.csv",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_feasibility.csv",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_log.txt",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_metric_difference_per_slot.csv",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_metric_differences.csv",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_metric_family_differences.csv",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_outside.csv",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_population.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_rates.csv",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_resume1_log.txt",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_resume2_log.txt",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_scores.csv",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "embedded_statuses.csv",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "end_to_end_per_slot.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "environment.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "execution.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "fast_rules.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "fast_verify.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "field_T1T2_fixed.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "field_independence_regression.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "file_metadata.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "finish.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "h4_components.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "h4_family_components.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "hypotheses.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "implementation_notes.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "initial.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "input_provenance.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "integrity.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "legacy_discrepancies.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "legacy_partial_reproduction.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "legacy_reproduction.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "main_before_resume_log.txt",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "main_checks.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "main_execution.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "main_failures.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "main_log.txt",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "main_outside.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "main_resume1_log.txt",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "main_resume2_log.txt",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "main_resume3_FAILURE_log.txt",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "main_saved_files.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "main_scores.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "matched_same_slots.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "new_tests.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "new_tests_log.txt",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "new_tests_log_import_FAIL.txt",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "old_source.json",
+    "legacy_room_origin": true,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "old_tests.json",
+    "legacy_room_origin": true,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "old_tests_log.txt",
+    "legacy_room_origin": true,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "old_tests_log_import_FAIL.txt",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "old_vs_fixed_full.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "osf_registration_steps.md",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "paired_difference_per_slot.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "paired_differences.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "per_pdf_refusals.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "pipeline.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "pipeline_log.txt",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "prereg_hashes.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "privacy.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "privacy_preflight.txt",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "privacy_scan.txt",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "privacy_scope.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "privacy_summary.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "r7_common.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "reference_gate_preflight.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "refusal_aware_by_outcome.csv",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "refusal_aware_end_to_end.csv",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "refusal_aware_gain.csv",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "refusal_aware_per_slot.csv",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "refusal_causes.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "refusal_correction.json",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "refusal_correction.py",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "refusal_correction_audit.csv",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "refusal_correction_log.txt",
+    "legacy_room_origin": false,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "repair_probe.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "repair_probe_log.txt",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "replay.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "replay.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "replay_log.txt",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "report.md",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "resume_fast.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "resume_verified.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "run.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "run_old_tests.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "runtime_acceleration.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "runtime_rules_v1.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "runtime_wrapper_v1.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "rw_partA_stirling.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "rw_partA_tests.csv",
+    "legacy_room_origin": true,
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "safe_run.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "score.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "shaping_preflight.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "stirling_width_source.json",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "table3_fixed_and_refused.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "table4_end_to_end.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "table6_field_pairs.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "table6_field_rates.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "test_room.py",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "verification.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  },
+  {
+    "file": "window_curve.csv",
+    "legacy_room_origin": "both modes or explicitly annotated per row",
+    "scope": "flag OFF fixed default; ON historical comparison; mixed files identify mode per row; source code metadata covers both configurations"
+  }
+]

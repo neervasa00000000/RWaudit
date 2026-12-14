@@ -1,0 +1,5 @@
+{
+  "source": "\"\"\"Memoize pure rule extraction on the existing immutable drawing snapshot.\"\"\"\nfrom rwaudit import context\nfrom rwaudit.detect import page_drawings\noriginal_vertical=context.vertical_rules\noriginal_horizontal=context.horizontal_rules\nlast=None\ncached_v=[]\ncached_h=[]\ndef refresh(page):\n    global last,cached_v,cached_h\n    drawings=page_drawings(page)\n    if drawings is not last:\n        cached_v=original_vertical(page);cached_h=original_horizontal(page);last=drawings\ndef vertical(page):refresh(page);return list(cached_v)\ndef horizontal(page):refresh(page);return list(cached_h)\ndef install():context.vertical_rules=vertical;context.horizontal_rules=horizontal\n",
+  "sha256": "3f13a22463546a41273d3e27f5091554d4d11a6a1ede7a2fb7f50fe49180f9a9",
+  "legacy_room_origin": "both modes"
+}

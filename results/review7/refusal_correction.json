@@ -1,0 +1,9 @@
+{
+  "corrected_utc": "2026-12-14T02:10:12.762605+00:00",
+  "constant_or_model_changes": false,
+  "raw_frozen_scores_preserved": true,
+  "affected_slot_policy_rows": 12,
+  "new_repairs_or_insertions": false,
+  "protocol_status": "implementation correction after seal; disclose as deviation, not a new fitted model",
+  "legacy_room_origin": false
+}

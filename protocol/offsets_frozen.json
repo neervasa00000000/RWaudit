@@ -1,0 +1,34 @@
+{
+  "seed": 20261212,
+  "training_documents": 101,
+  "offsets": {
+    "pymupdf": {
+      "offset_pt": -0.019899999999999807,
+      "n_train_slots": 271,
+      "training_split": "thread0_first_half_docs",
+      "correction": "observed_width_minus_offset"
+    },
+    "stirling_pad0": {
+      "offset_pt": -0.6722812499999975,
+      "n_train_slots": 254,
+      "training_split": "thread0_first_half_docs",
+      "correction": "observed_width_minus_offset"
+    },
+    "stirling_pad3": {
+      "offset_pt": -0.6722812499999975,
+      "n_train_slots": 254,
+      "training_split": "thread0_first_half_docs",
+      "correction": "observed_width_minus_offset"
+    },
+    "pdfredactor": {
+      "offset_pt": 14.453647265625001,
+      "n_train_slots": 151,
+      "training_split": "thread0_first_half_docs",
+      "correction": "observed_width_minus_offset"
+    }
+  },
+  "source_sha256": {
+    "groundtruth.csv": "b8100fef10f360d8650c94ddff6eb6d33f765d3774ddfdbf2ce8b8839c9c1b8e",
+    "attack.csv": "27b1cf6ded10e6900987ed0c9bf46349213b3c522fb133a93463a7f150d20d53"
+  }
+}

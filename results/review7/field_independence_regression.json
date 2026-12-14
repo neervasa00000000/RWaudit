@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "within_context_ranges_pt": [
+    0.0,
+    0.0
+  ],
+  "context_types": [
+    "T1",
+    "T2"
+  ],
+  "names_per_context": 3,
+  "legacy_room_origin": false,
+  "scope": "synthetic production-default regression replication; no held-out insertion",
+  "recorded_utc": "2026-12-14T01:28:46.297170+00:00"
+}

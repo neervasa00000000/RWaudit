@@ -1,0 +1,71 @@
+{
+  "prereg_tracked": false,
+  "git_history_rows": 0,
+  "independent_before_open_proof": false,
+  "qualification": "untracked PREREG has no Git timestamps; local seal/access-log chronology is self-recorded evidence, not independent timestamp attestation",
+  "refs": [
+    [
+      "refs/heads/main",
+      "6cd26fcb468237dbbef32d6c981cb4502abe64a4"
+    ],
+    [
+      "refs/tags/V1",
+      "6cd26fcb468237dbbef32d6c981cb4502abe64a4"
+    ],
+    [
+      "refs/tags/paper-v5.7",
+      "984c3013075c8dda061adb39e5ea689b2790c46b"
+    ],
+    [
+      "refs/tags/v1.0-manuscript",
+      "0c9397a64960183b2956b14edbefaafc9d264b61"
+    ],
+    [
+      "refs/tags/v1.1-artifact",
+      "d8d15a531318cfe659e1fd5091f294ab4718ae6f"
+    ],
+    [
+      "refs/tags/v1.2-artifact",
+      "a71fac683afa6f3ae8a3218e33a046dc3cab9d21"
+    ],
+    [
+      "refs/tags/v1.3-artifact",
+      "b0f4199fb60d3e37e44fc3821a4bfad5e073126b"
+    ]
+  ],
+  "paper_source_sha256": "56f1cf7d2f48de1418ba54d0c770c9a1ba7dba3b673c64664c1c7a3ab19561b8",
+  "old_protocol_lock": {
+    "approved_client_date": "2026-12-13",
+    "sealed_utc": "2026-12-12T14:53:42.787955+00:00",
+    "prereg_sha256": "ba661964ac502e1566a9b1480046026fd203afc38fcef62f409c41f9310809a6",
+    "offsets_sha256": "deb50e25e12ed5ac1bce18d25d843bcb8b296065211728e20061aa94974156a0",
+    "thread1_accessed_at_seal": false,
+    "max_slot_instances": 1200,
+    "max_source_documents_opened": 400,
+    "execution": "local_mac",
+    "budget_aud": 0
+  },
+  "access_events": [
+    {
+      "utc": "2026-12-12T14:54:32.275623+00:00",
+      "event": "first_thread1_file_check_after_protocol_seal",
+      "prereg_sha256": "ba661964ac502e1566a9b1480046026fd203afc38fcef62f409c41f9310809a6"
+    },
+    {
+      "utc": "2026-12-12T15:22:03.217439+00:00",
+      "event": "first_zip_open",
+      "prereg_sha256": "ba661964ac502e1566a9b1480046026fd203afc38fcef62f409c41f9310809a6",
+      "source_manifest_sha256": "3ac5eaa6051fce4794cb15bf0fd46f2322a5423b4f037aa5510cb8d24a44a0df"
+    }
+  ],
+  "amendment": {
+    "amendment_date_local": "2026-12-13",
+    "recorded_utc": "2026-12-13T04:05:40.899221+00:00",
+    "before_sha256": "ba661964ac502e1566a9b1480046026fd203afc38fcef62f409c41f9310809a6",
+    "after_sha256": "f852cf3d877c1e4d0b7f6c6271ba4f2e777f5b5ec69b53af613ba4651464c02f",
+    "reason": "outside review; new post-hoc exploratory analyses A1-A8 and B1-B3; C provenance/export",
+    "part_b_started": true,
+    "initial_measurement": "post-amendment extraction smoke check includes embedded-font feasibility",
+    "first_measurement_utc": "2026-12-13T04:30:26.919764+00:00"
+  }
+}

@@ -1,0 +1,11 @@
+variant,legacy_room_origin,population,n_pdfs,mean_refusals,median_refusals,pdfs_with_refusal,share_with_refusal,all_slots_refused_pdfs,share_all_refused,weighting
+class_0.5em,False,evaluated_primary_PDFs,165,0.32727272727272727,0.0,40,0.24242424242424243,6,0.03636363636363636,unweighted PDF rate; zero-slot PDFs never all-refused
+class_0.5em,False,all_226_attempted_PDFs,226,0.23893805309734514,0.0,40,0.17699115044247787,6,0.02654867256637168,unweighted PDF rate; zero-slot PDFs never all-refused
+class_1em,False,evaluated_primary_PDFs,165,0.40606060606060607,0.0,52,0.3151515151515151,8,0.048484848484848485,unweighted PDF rate; zero-slot PDFs never all-refused
+class_1em,False,all_226_attempted_PDFs,226,0.29646017699115046,0.0,52,0.23008849557522124,8,0.035398230088495575,unweighted PDF rate; zero-slot PDFs never all-refused
+class_2em,False,evaluated_primary_PDFs,165,0.5636363636363636,0.0,67,0.40606060606060607,12,0.07272727272727272,unweighted PDF rate; zero-slot PDFs never all-refused
+class_2em,False,all_226_attempted_PDFs,226,0.41150442477876104,0.0,67,0.29646017699115046,12,0.05309734513274336,unweighted PDF rate; zero-slot PDFs never all-refused
+field,False,evaluated_primary_PDFs,165,2.018181818181818,2.0,155,0.9393939393939394,100,0.6060606060606061,unweighted PDF rate; zero-slot PDFs never all-refused
+field,False,all_226_attempted_PDFs,226,1.4734513274336283,2.0,155,0.6858407079646017,100,0.4424778761061947,unweighted PDF rate; zero-slot PDFs never all-refused
+class_0.5em_norel,False,evaluated_primary_PDFs,165,0.0,0.0,0,0.0,0,0.0,unweighted PDF rate; zero-slot PDFs never all-refused
+class_0.5em_norel,False,all_226_attempted_PDFs,226,0.0,0.0,0,0.0,0,0.0,unweighted PDF rate; zero-slot PDFs never all-refused

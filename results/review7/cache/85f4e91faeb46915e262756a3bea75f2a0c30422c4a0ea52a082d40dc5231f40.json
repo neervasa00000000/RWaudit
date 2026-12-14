@@ -1,0 +1,46 @@
+{
+  "scores": [],
+  "checks": [],
+  "outside": [],
+  "statuses": [
+    {
+      "split": "thread1",
+      "cohort": "primary",
+      "slot_hash": "a2b31101382d32fee25b6e16d2cee0ae95f19d929efecdf032a2c2a8a9ab0c1f",
+      "context_hash": "5bcafbbe661116cb8e9341e082e692ed0ea4021bd1e33760978c73a990008911",
+      "doc_hash": "f4ebe6275bf932e9e1666526a6218decaeae7de555605abfc6ac7ca2695f7ffb",
+      "name_hash": "2b6835473cc622f672629818b49dbf934971d74c0fca457216f7293b53eac6ae",
+      "slot_type": "T3",
+      "family": "Arial/Helvetica",
+      "status": "no_embedded_program",
+      "feasible": 0,
+      "legacy_room_origin": false
+    },
+    {
+      "split": "thread1",
+      "cohort": "primary",
+      "slot_hash": "ec7c4a7ae2b99c1fdfe132ba55357e10ea59c47321b5bcb305349c8e23522a96",
+      "context_hash": "0cf8965c4b1beadacf1152c9d87c8447752ba16c96b1ab73c8d9464178bd9861",
+      "doc_hash": "f4ebe6275bf932e9e1666526a6218decaeae7de555605abfc6ac7ca2695f7ffb",
+      "name_hash": "07d2a7c4ec806de4c9060df1a66f339cf38611057d88ed76c7ef04ae33406b83",
+      "slot_type": "T1",
+      "family": "Arial/Helvetica",
+      "status": "no_embedded_program",
+      "feasible": 0,
+      "legacy_room_origin": false
+    },
+    {
+      "split": "thread1",
+      "cohort": "primary",
+      "slot_hash": "2be67aee82b7341ae6175e1885d59ea7c44f3acdf2984b6dbc9fe7800377b578",
+      "context_hash": "b72cfe409c951c7c3eff4fc7e8ca31c904b026b786cffc80cb7db2fb21846462",
+      "doc_hash": "f4ebe6275bf932e9e1666526a6218decaeae7de555605abfc6ac7ca2695f7ffb",
+      "name_hash": "9d0d91ba2184e53f6dd6d7c22af363e0d195bd92aa10e710d72da1ba498d61dd",
+      "slot_type": "T3",
+      "family": "Arial/Helvetica",
+      "status": "no_embedded_program",
+      "feasible": 0,
+      "legacy_room_origin": false
+    }
+  ]
+}

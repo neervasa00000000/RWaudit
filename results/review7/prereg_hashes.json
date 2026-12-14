@@ -1,0 +1,26 @@
+{
+  "before_sha256": "4ed43dedea5a9de47efc4b16931d2197a36bfb9a4c3c5a9a5894ffd642ce10b5",
+  "after_sha256": "36b4239b15efdd6cb08076e709dfc8ccee94a599e3893ea1d1b87dc42071a622",
+  "recorded_utc": "2026-12-13T13:39:49.159412+00:00",
+  "code_hashes": {
+    "rwaudit/fix.py": "068c7690aaa4800db984c0dfeb4cb8f2c23e0b93b978e42e69d7dfd96e09eb82",
+    "rwaudit/verify.py": "1527cb8c2e1fe6408652a2b45fb9b1785b988acba5d43b24239cdb884d79cded",
+    "rwaudit/__main__.py": "1cee478d1f6e881b80f945cb8cfebaf2079903923bfa2e79537b9b245f250eed",
+    "rwaudit/fonts.py": "f7cb644586df6330dd37aed56504a073bbdf29fa438747892cff9eda996f1944",
+    "rwaudit/context.py": "a7fb1d8385b6193a95385b38dc365935e29327446b749621addcf457f73d8f29",
+    "rwaudit/detect.py": "e5f5d1f7776c83b4e51c18c51af85b12f1471732246e2d8dd7b3223325b67b7e",
+    "rwaudit/observe.py": "0eff62a17749f615b324cd5beabb661ba312d8b3df22009ed1014dea5b9d7be8",
+    "rwaudit/score.py": "d5442bf7074bd1687a9fcaea8929bc2e779a41ba59ab3dabc47aa9aa16bdcd53",
+    "results/review7/r7_common.py": "50b0b9b4f5ca3af516f5f874bd16fb8f69ca25d89e48837dcee809b4796d94b2",
+    "results/review7/embedded.py": "f5478b432857d57d52f214115b753c4054f805929616857672fa31453ca62bcb",
+    "results/review7/score.py": "d4b9ec3eb536cb806aeacf9848c6525f94ed720be084119effc2d6094426401a",
+    "results/review7/run.py": "0bfe1baa8cdb101ec30dccbe51dd949be5ccdffed58516315246d95a0e2e7f0d",
+    "results/review5/review5_common.py": "18e9f377132e1fde1ed1e03efc74f0c3ea0d7c4ed9adb23c003e689c20a2ec86",
+    "results/review6/review6_common.py": "7a5518671f7182b1379fc4f23708ad19fe7e8833e2d016d831484396b92317ab",
+    "scripts/rw_thread1_common.py": "cc3b5ecbc5202021faf0c07810c5aa64c10357f59b58d6cd7405cbc16707b392",
+    "results/rw_thread1_offsets_frozen.json": "deb50e25e12ed5ac1bce18d25d843bcb8b296065211728e20061aa94974156a0"
+  },
+  "legacy_room_origin": "OFF primary; ON comparison",
+  "new_constants_fitted_on_thread1": false,
+  "osf_registration_created": false
+}

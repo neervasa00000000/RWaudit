@@ -1,0 +1,14 @@
+[
+  {
+    "word": "\u004deans",
+    "context": "\u004deans (bits)",
+    "file": "protocol/protocol",
+    "reason": "Existing reviewed statistical label in byte-identical protocol snapshot"
+  },
+  {
+    "word": "\u004deans",
+    "context": "\u004deans (bits)",
+    "file": "protocol/amendment",
+    "reason": "Existing reviewed statistical label in byte-identical protocol snapshot"
+  }
+]
